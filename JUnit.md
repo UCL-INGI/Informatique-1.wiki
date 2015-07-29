@@ -23,7 +23,7 @@ java -cp .:/usr/share/java/junit.jar:/usr/share/hamcrest-core.jar MonFichier1
 Méthodes de JUnit
 =================
 
-JUnit met à votre disposition différentes fonctions dans sin [API](http://junit.org/javadoc/latest/). L'API de la classe [Assert](http://junit.org/javadoc/latest/org/junit/Assert.html) fournit des méthodes très utiles, semblables aux assertions, notamment :
+JUnit met à votre disposition différentes fonctions dans son [API](http://junit.org/javadoc/latest/). L'API de la classe [Assert](http://junit.org/javadoc/latest/org/junit/Assert.html) fournit des méthodes très utiles, semblables aux assertions, notamment :
 -   `AssertEquals`, qui permet de vérifier si deux objets ou valeurs sont égaux (au sens de `equals`).
 -   `AssertNotEquals`, qui permet de vérifier si deux objets ou valeurs sont différents (au sens de `equals`).
 -   `AssertTrue`, qui permet de vérifier si une expression booléenne est vraie.
