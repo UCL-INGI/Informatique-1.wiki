@@ -11,8 +11,9 @@ Cela peut être réalisé en suivant quelques étapes simples.
     ∗ @pre -
     ∗ @post affiche le maximum entre les nombres entiers a et b
     *
-    ∗ / "
+    ∗ /
 ```
+"
 
 ##J'écris la réponse à la question
 
