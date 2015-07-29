@@ -18,7 +18,7 @@ Vous pourrez ensuite exécuter votre programme comme ceci :
 java -cp .:/usr/share/java/junit.jar:/usr/share/hamcrest-core.jar MonFichier1
 ~~~~
 
-*Notez que les ":" dans les chemins des fichiers .jar permettent d'indiquer à l'option -cp que l'on donne le chemin d'un nouveau fichiers .jar contenant une librairie Java.*
+*Notez que les ":" dans les chemins des fichiers .jar permettent d'indiquer à l'option -cp que l'on donne le chemin d'un nouveau fichier .jar contenant une librairie Java.*
 
 
 JUnit met à votre disposition différentes fonctions dans sin [API](http://junit.org/javadoc/latest/). L'API de [Assert](http://junit.org/javadoc/latest/org/junit/Assert.html) fournit des méthodes très utiles, semblables aux assertions, notamment :
