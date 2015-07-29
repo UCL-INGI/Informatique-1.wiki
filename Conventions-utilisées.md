@@ -51,7 +51,7 @@ La méthode `main` retourne 127 lorsque tout s'est passé correctement. Cela per
 
 Comme nous utilisons JUnit pour les méthodes de Test, la manière la plus simple de rédiger les tests est de faire une méthode par test unitaire. Pour que la méthode `JUnitCore.runClasses` sache quelle méthode exécuter pour les tests, la signature de chaque méthode de Test doit avoir le label `@Test` sur la ligne au-dessus. Prenons un exemple d'une courte méthode de test :
 
-~~~~ {.sourceCode .java}
+```java
 private static String str = "Le code semble comporter des erreurs : ";
 
 /**
@@ -90,7 +90,7 @@ public void testPos(){
         fail(str + "\n" + e.getMessage());
     }
 }
-~~~~
+```
 
 On peut constater plusieurs choses :
 
@@ -114,9 +114,9 @@ Idéalement, les classes de test seront décomposées en trois fichiers distinct
 -   La classe contenant la réponse correcte à l'exercice, séparée de la classe principale pour ne pas qu'une erreur mal placée puisse afficher le code des méthodes de test lors de la compilation. Cette classe aura le même nom que la classe principale, mais avec le suffixe "`Stu`", pour indiquer qu'il s'agit de la classe contenant le code de l'étudiant, mais vide car sans ce dernier. La classe s'appellera donc `ClasseInginiousStu` et le fichier du code source devra alors s'appeler `ClasseInginiousStu.java`. Ce fichier ne sera pas utile en tant que tel à INGInious mais il sera utile pour exécuter vos tests sur votre ordinateur. Écrivez vos tests comme si c'était une vraie réponse d'étudiant.
 -   Une copie du fichier "`Stu`", à l'identique ( **La classe doit aussi avoir le suffixe Stu** ), mais vous enleverez la réponse à l'exercice que l'étudiant doit écrire lui-même et vous la remplacez par cette ligne-là :
 
-~~~~ {.sourceCode .bash}
+```bash
 @   @q1@@
-~~~~
+```
 
 Vous remplacerez `q1` par l'id de la sous-question de l'exercice. Si l'exercice n'a qu'une seule sous-question (cas idéal), laissez `q1`. S'il y a plusieurs endroits où l'étudiant doit répondre, et donc plusieurs sous-questions, mettez la même ligne avec `q1` pour la première sous-question, `q2` pour la deuxième, etc.
 
