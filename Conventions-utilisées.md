@@ -14,20 +14,20 @@ Pour ce qui est de la classe de tests, c'est elle qui contiendra la méthode mai
 
 N'oubliez pas d'importer les packages nécessaires de JUnit pour lancer vos tests. Vous pouvez copier-coller les imports que nous avons faits dans la plupart de nos fichiers tests, c'est à dire :
 
-~~~~ {.sourceCode .java}
+```java
 import static org.junit.Assert.*;
 
 import org.junit.runner.JUnitCore;
 import org.junit.runner.Result;
 import org.junit.Test;
 import org.junit.runner.notification.Failure;
-~~~~
+```
 
 ###La méthode main
 
 Pour se faciliter la tâche, la méthode `main` aura toujours la même forme. Vous pourrez donc la copier-coller directement dans votre classe de test :
 
-~~~~ {.sourceCode .java}
+```java
 public static void main(String[] args){
         // On lance toutes les méthodes de test de la classe.
     Result result = JUnitCore.runClasses(M4Q7.class);
@@ -43,7 +43,7 @@ public static void main(String[] args){
         System.exit(127);
     }
 }
-~~~~
+```
 
 La méthode `main` retourne 127 lorsque tout s'est passé correctement. Cela permettra a INGInious de constater que l'exercice a été réussi et d'afficher un feedback "vert". Chaque erreur sera affichée sur `System.err`. Cela permettra à INGInious d'afficher à l'étudiant les erreurs survenues lors des tests effectués si l'exercice n'a pas été réussi. Si l'exercice n'est pas réussi, INGinious affichera à l'étudiant tout ce qui aura été écrit sur `System.err`, donc n'affichez pas d'informations inutiles pour l'étudiant et encore moins des "flags" pour débugger vos tests. La méthode `JUnitCore.runClasses` est la méthode qui lancera toutes les méthodes de tests que vous aurez rédigées.
 
