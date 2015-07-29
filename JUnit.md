@@ -2,7 +2,7 @@
 Installer JUnit
 ===============
 
-`JUnit` est déjà intégré dans `BlueJ` et `Eclipse`. Les notes du cours expliquent déjà comment utiliser JUnit sur `BlueJ`. Les explications suivantes vous intéresseront si vous compilez vos programme avec le terminal (ce qui est un bon entraînement et vous permettra de comprendre comment fonctionne le container).
+`JUnit` est déjà intégré dans `BlueJ` et `Eclipse`. Les notes du cours expliquent déjà comment utiliser JUnit sur `BlueJ`. Les explications suivantes vous intéresseront si vous compilez vos programme avec le terminal (ce qui est un bon entraînement et vous permettra de mieux comprendre comment fonctionnent le container et le script).
 
 Pour installer `Junit`, il vous faudra télécharger les deux fichiers JAR contenant la librairie : `hamcrest-core.jar` et `junit.jar`, disponibles sur le site de [Junit](https://github.com/junit-team/junit/wiki/Download-and-Install).
 
