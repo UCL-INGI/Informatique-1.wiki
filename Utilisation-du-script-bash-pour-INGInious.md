@@ -22,4 +22,6 @@ Pour faire en sorte que le template fonctionne avec vos tests, il suffit de modi
 
 -   La variable `CORR`, qu'il faut mettre à 1 si vous avez créé une classe `Corr` pour cet exercice, pour que le script la compile. Laissez cette variable à 0 si vous n'utilisez pas de classe `Corr`
 
--   La variable `EXECCUSTOM`, qu'il faut mettre à 1 si vous comptez exécuter un script custom écrit en `shell` avant de compiler le code de l'étudiant. Cela pourra s'avérer utile si vous voulez interdire l'utilisation d'une certaine méthode dans un exercices et que vous voulez rechercher dans le code de l'étudiant s'il n'y fait pas appel, avec un [`grep`](http://linuxcommand.org/man_pages/grep1.html), par exemple.
+-   La variable `EXECCUSTOM`, qu'il faut mettre à 1 si vous comptez exécuter un script custom écrit en `shell` avant de compiler le code de l'étudiant. Cela pourra s'avérer utile si vous voulez interdire l'utilisation d'une certaine méthode dans un exercices et que vous voulez rechercher dans le code de l'étudiant s'il n'y fait pas appel, avec un [`grep`](http://linuxcommand.org/man_pages/grep1.html), par exemple. Dans la plupart des cas, il suff
+
+|salut|
