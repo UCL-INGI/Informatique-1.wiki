@@ -22,8 +22,7 @@ Pour faire en sorte que le template fonctionne avec vos tests, il suffit de modi
 
 -   La variable `CORR`, qu'il faut mettre à 1 si vous avez créé une classe `Corr` pour cet exercice, pour que le script la compile. Laissez cette variable à 0 si vous n'utilisez pas de classe `Corr`
 
--   La variable `EXECCUSTOM`, qu'il faut mettre à 1 si vous comptez exécuter un script custom écrit en `shell` avant de compiler le code de l'étudiant. Cela pourra s'avérer utile si vous voulez interdire l'utilisation d'une certaine méthode dans un exercices et que vous voulez rechercher dans le code de l'étudiant s'il n'y fait pas appel, avec un [`grep`](http://linuxcommand.org/man_pages/grep1.html), par exemple. Dans la plupart des cas, il suff
+-   La variable `EXECCUSTOM`, qu'il faut mettre à 1 si vous comptez exécuter un script custom écrit en `shell` avant de compiler le code de l'étudiant. Cela pourra s'avérer utile si vous voulez interdire l'utilisation d'une certaine méthode dans un exercices et que vous voulez rechercher dans le code de l'étudiant s'il n'y fait pas appel, avec un [`grep`](http://linuxcommand.org/man_pages/grep1.html), par exemple. Dans la plupart des cas, il suffit de laisser cette variable à zéro.
 
-+-------+
-| salut |
-+-------+
+-   La variable `NEXERCICES`, qui contient le nombre de sous-questions auxquelles l'étudiant doit répondre dans une même tâche INGInious. Il est en général recommandé de laisser cette variable à 1 etde n'avoir qu'une seule sous-question dans votre exercice. Il est impératif d'appeler votre sous-question "`q1`" si vous voulez que le script fonctionne parfaitement. Nous évoquerons plus tard comment gérer le fait d'avoir plusieurs sous-questions dans une même tâche INGInious. 
+
