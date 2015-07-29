@@ -1,7 +1,3 @@
--   Introduction
--   Installer JUnit
--   Une classe de tests en Java
-
 Introduction
 ============
 
