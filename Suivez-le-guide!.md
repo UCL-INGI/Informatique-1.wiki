@@ -4,7 +4,7 @@ Cela peut être réalisé en suivant quelques étapes simples.
 
 ##Je rédige un énoncé
 
-*"Ecrivez la signature et le corps d’une methode baptisée afficheMax qui prendre deux nombres entiers comme arguments et affiche le plus grand de ces nombres. La spécification de cette méthode est :*
+*"Ecrivez la signature et le corps d’une methode baptisée afficheMax qui prendre deux nombres entiers comme arguments et affiche le plus grand de ces nombres. La spécification de cette méthode est :"*
 
 ```java
    /**
@@ -13,7 +13,6 @@ Cela peut être réalisé en suivant quelques étapes simples.
     *
     ∗ /
 ```
-"
 
 ##J'écris la réponse à la question
 
@@ -71,8 +70,5 @@ J'ai écrit un TestCase avec trois tests qui représentent *indépendamment* tro
 
 |                                                                  |
 |:----------------------------------------------------------------:|
-| L'un des talents que cela développe d'écrire des tests est       |
-| *d'imaginer* le comportement d'un bout de code informatique dans |
-| différentes situations données et de déterminer lesquelles ce ces|
-| situations sont les plus intéressantes à vérifer!                |
+| L'un des talents que cela développe d'écrire des tests est *d'imaginer* le comportement d'un bout de code informatique dans différentes situations données et de déterminer lesquelles ce ces situations sont les plus intéressantes à vérifer!|
 
