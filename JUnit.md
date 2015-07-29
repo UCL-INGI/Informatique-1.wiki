@@ -19,3 +19,15 @@ java -cp .:/usr/share/java/junit.jar:/usr/share/hamcrest-core.jar MonFichier1
 ~~~~
 
 *Notez que les ":" dans les chemins des fichiers .jar permettent d'indiquer à l'option -cp que l'on donne le chemin d'un nouveau fichiers .jar contenant une librairie Java.*
+
+
+JUnit met à votre disposition différentes fonctions dans sin [API](http://junit.org/javadoc/latest/). L'API de [Assert](http://junit.org/javadoc/latest/org/junit/Assert.html) fournit des méthodes très utiles, semblables aux assertions, notamment :
+-   `AssertEquals`, qui permet de vérifier si deux objets ou valeurs sont égaux (au sens de `equals`).
+-   `AssertNotEquals`, qui permet de vérifier si deux objets ou valeurs sont différents (au sens de `equals`).
+-   `AssertTrue`, qui permet de vérifier si une expression booléenne est vraie.
+-   `AssertFalse`, qui permet de vérifier si une expression booléenne est fausse.
+-   `AssertNull`, qui permet de vérifier si une référence vers un objet est `null`.
+-   `AssertNotNull`, qui permet de vérifier si une référence vers un objet est non `null`
+-   `fail`, qui se comporte comme une assertion qui échoue tout le temps (lance toujours une `AssertionError`).
+
+Ces méthodes peuvent toutes prendre comme premier argument une chaîne de caractères qui contiendra le message d'erreur qui sera affiché lorsque l'assertion échoue. Quand l'assertion échoue, une `AssertionError` est lancée et le programme s'arrêtera avec le message d'erreur.
