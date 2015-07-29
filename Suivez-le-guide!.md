@@ -68,7 +68,5 @@ La première classe que j'écrit ressemble dans un premie temps à ceci :
 
 J'ai écrit un TestCase avec trois tests qui représentent *indépendamment* trois situations dans lesquelles la question de mon énoncé pourrait être posée.
 
-|                                                                  |
-|:----------------------------------------------------------------:|
 | L'un des talents que cela développe d'écrire des tests est *d'imaginer* le comportement d'un bout de code informatique dans différentes situations données et de déterminer lesquelles ce ces situations sont les plus intéressantes à vérifer!|
 
