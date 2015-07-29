@@ -2,7 +2,7 @@ J'ai participé au cours LFSAB1401 et j'ai trouvé stimulante la réalisation de
 
 Cela peut être réalisé en suivant quelques étapes simples.
 
-##Je rédige un énoncé
+###Je rédige un énoncé
 
 *"Ecrivez la signature et le corps d’une methode baptisée afficheMax qui prendre deux nombres entiers comme arguments et affiche le plus grand de ces nombres. La spécification de cette méthode est :"*
 
@@ -14,19 +14,19 @@ Cela peut être réalisé en suivant quelques étapes simples.
     ∗ /
 ```
 
-##J'écris la réponse à la question
+###J'écris la réponse à la question
 
-L'ideal serait que je connaisse tout de même déja moi même la réponse à la question que je souhaite poser :)
+L'ideal serait que je connaisse tout de même déja la réponse à la question que je souhaite poser :)
 
 Je me sert de blueJ pour écrire le code java qui correspond à la réponse correcte.
 
-##J'écris les calsses de tests qui vont permettre de vérifier les résultats.
+##J'écris les classes de tests qui vont permettre de vérifier les résultats.
 
 A force d'écrire des tests des programmeurs en sont venus à la conclusion qu'il serait très utile de créer un outil spécifique pour cela.
 
 L'emploi du framework JUnit à été vue en fin de quadrimestre. Il est possible pour moi d'écrire mes tests sans mais m'en servir me facilitera énormément la tâche au final.
 
-La première classe que j'écrit ressemble dans un premie temps à ceci :
+La première classe que j'écrit ressemble dans un premier temps à ceci :
 
 ```java
 
