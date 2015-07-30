@@ -5,7 +5,7 @@ Pour qu'INGInious puisse lancer les exercices, il faut lui fournir un script éc
 
 Pas de panique, inutile d'avoir des connaissances en bash, nous vous avons écrit un template dans lequel il suffira de modifier une ou deux variables d'entête pour le faire fonctionner correctement, **pour peu que vous ayez respecté les conventions énoncées dans [la section qui leur est dédiée](https://github.com/UCL-INGI/LFSAB1401/wiki/Conventions-utilis%C3%A9es)**.
 
-Ce template est le fichier `run` disponible **ICI** *insérer lien*. Il vous suffira de le télécharger (ou de le copier/coller), puis de la modifier sur votre ordinateur puis qu'il corresponde à vos tests.
+Ce template est le fichier `run` disponible **[ICI](https://github.com/UCL-INGI/LFSAB1401/blob/master/run)**. Il vous suffira de le télécharger (ou de le copier/coller), puis de la modifier sur votre ordinateur puis qu'il corresponde à vos tests.
 
 Comment utiliser le template
 ============================
