@@ -6,7 +6,7 @@ Installer JUnit
 
 Pour installer `Junit`, il vous faudra télécharger les deux fichiers JAR contenant la librairie : `hamcrest-core.jar` et `junit.jar`, disponibles sur le site de [Junit](https://github.com/junit-team/junit/wiki/Download-and-Install).
 
-Une fois ces deux fichiers téléchargés, il vous suffira de les ajouter à votre classpath. Pour ce faire, il suffira d'ajouter l'option `-cp` lors de la compilation et de l'exécution du programme, avec comme argument l'emplacement des deux fichiers. Par exemple, si vous avez placés ces deux fichiers dans le répertoire `/usr/share/java/` (location standard), il vous suffit de compiler vos fichiers comme ceci :
+Une fois ces deux fichiers téléchargés, il vous suffira de les ajouter à votre classpath. Pour ce faire, il suffira d'ajouter l'option `-cp` lors de la compilation et de l'exécution du programme, avec comme argument l'emplacement des deux fichiers. Par exemple, si vous avez placé ces deux fichiers dans le répertoire `/usr/share/java/` (location standard), il vous suffit de compiler vos fichiers comme ceci :
 
 ~~~~ {.sourceCode .bash}
 javac -cp .:/usr/share/java/junit.jar:/usr/share/hamcrest-core.jar MonFichier1.java MonFichier2.java
@@ -18,7 +18,7 @@ Vous pourrez ensuite exécuter votre programme comme ceci :
 java -cp .:/usr/share/java/junit.jar:/usr/share/hamcrest-core.jar MonFichier1
 ~~~~
 
-*Notez que les ":" dans les chemins des fichiers .jar permettent d'indiquer à l'option -cp que l'on donne le chemin d'un nouveau fichier .jar contenant une librairie Java.*
+*Notez que les ":" dans les chemins des fichiers .jar permettent d'indiquer à l'option -cp que l'on donne le chemin d'un nouveau fichier .jar contenant une librairie Java. Le "." signifie à l'option -cp qu'il faut aussi chercher des classes dans le dossier courant (sur les systèmes UNIX, le "." signifie le dossier dans lequel on se trouve actuellement)*
 
 Méthodes de JUnit
 =================
