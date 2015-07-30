@@ -603,7 +603,7 @@ context: |-
 ```
     .. code-block :: java
 
-    /∗∗
+       /∗∗
         ∗ @pre -
         ∗ @post affiche le maximum entre les nombres entiers a et b
         ∗ /
