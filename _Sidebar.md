@@ -5,4 +5,4 @@
 * [[Conventions utilisées]]
 * [[Utilisation du script bash pour INGInious]]
 * [[Publier des exercices]]
-* [[Bonnes pratiques]]
+* [[Trucs et astuces]]
