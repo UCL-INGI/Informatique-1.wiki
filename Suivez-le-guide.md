@@ -299,7 +299,7 @@ public class MonExoTests extends junit.framework.TestCase
 ```
 Je voudrais vérifier que le code de l'étudiant et le code du corrigé impriment bien la même réponse à l'écran en me servant des assertions de JUnit.
 
-La méthode ``nextInt()`` est l'une des méthodes rendues disponibles par le générateur pour créer des valeurs entières alétoires. Je génère donc des valeurs jusqu'à ce qu'elles respectent mes spécifications pour ``a`` et ``b``.
+La méthode ``nextInt()`` est l'une des méthodes rendues disponibles par le générateur pour créer des valeurs entières aléatoires. Je génère donc des valeurs jusqu'à ce qu'elles respectent mes spécifications pour ``a`` et ``b``.
 
 Mais ma classe test ne peut pas encore être exécutée car en vrai une méthode assertPrintsRightAnswer() n'existe pas. Toutefois, comme vous aurez pu le remarquer en programmation, tout ce dont on a besin et qui n'existe pas n'attend que d'être crée :
 
