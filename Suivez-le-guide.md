@@ -344,7 +344,7 @@ Mais ma classe test ne peut pas encore être exécutée car en vrai une méthode
 					"\nLa réponse attendue : "+rep1, rep1.equals(rep2));
 		}
 ```
-Cette méthode auxiliaire détourne les Strings que l'exécution du code des deux exercices afficherait à l'écran et les met dans les variables ``rep1`` et ``rep2``. Elle compare ensite à l'aide de la méthode equals le contenu des deux String et lance une exception de type ``AssertionError`` si le contenu n'est pas le même. Vous n'avez pas à comprendre le contenu de cette méthode en détails jusqu'à l'appel de la méthode ``asssertTrue()``. La section [JUnit][https://github.com/UCL-INGI/LFSAB1401/wiki/JUnit#m%C3%A9thodes-de-junit] vous parles d'autres méthodes utiles disponibles.
+Cette méthode auxiliaire détourne les Strings que l'exécution du code des deux exercices afficherait à l'écran et les met dans les variables ``rep1`` et ``rep2``. Elle compare ensite à l'aide de la méthode equals le contenu des deux String et lance une exception de type ``AssertionError`` si le contenu n'est pas le même. Vous n'avez pas à comprendre le contenu de cette méthode en détails jusqu'à l'appel de la méthode ``asssertTrue()``. La section [JUnit](https://github.com/UCL-INGI/LFSAB1401/wiki/JUnit#m%C3%A9thodes-de-junit) vous parles d'autres méthodes utiles disponibles.
 
 Le rendu final de ma classe est le suivant:
 
@@ -507,7 +507,7 @@ En utilisant les fonctionalités de BlueJ afin d'écrire ces tests, BlueJ s'est 
 [Exécution dans BlueJ][]
 
 
-Afin que mes tests deviennent plus portables, une [section][https://github.com/UCL-INGI/LFSAB1401/wiki/Conventions-utilis%C3%A9es] de ce manuel est dédié à montrer comment écrire le reste des classes requises en expliquant les conventions dont nous nous sommes servis pour cela. 
+Afin que mes tests deviennent plus portables, une [section](https://github.com/UCL-INGI/LFSAB1401/wiki/Conventions-utilis%C3%A9es) de ce manuel est dédié à montrer comment écrire le reste des classes requises en expliquant les conventions dont nous nous sommes servis pour cela. 
 
 Dans mon cas, il faudra juste une classe MonExo qui contiendra la méthode ``main`` qui fera tourner les tests et qui récupèrera les résultats:
 ```java
@@ -563,4 +563,4 @@ public class MonExo
 Vous remarquerez que grace à l'exrension de la classe ``TestCase``,
 je n'ai pas besoin de me servir de la classe ``Assert`` ni de mettre entre autres les annotations ``@Test`` au dessus des méthodes.
 
-Un autre exemple de comment écrire un test pour un exercice donné se trouve dans la section disponible [ici][https://github.com/UCL-INGI/LFSAB1401/wiki/Conventions-utilis%C3%A9es#nommage-des-fichiers-classes-java].
+Un autre exemple de comment écrire un test pour un exercice donné se trouve dans la section disponible [ici](https://github.com/UCL-INGI/LFSAB1401/wiki/Conventions-utilis%C3%A9es#nommage-des-fichiers-classes-java).
