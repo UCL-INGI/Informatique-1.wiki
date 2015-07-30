@@ -504,7 +504,7 @@ Je "teste mes tests" afin d'être sur qu'ils se comportent comme je le veux. J'i
 
 En utilisant les fonctionalités de BlueJ afin d'écrire ces tests, BlueJ s'est chargé lui-même de mettre en place le reste des classes nécessaires. 
 
-![Exécution dans BlueJ][https://github.com/UCL-INGI/LFSAB1401/blob/master/images/bluej.png]
+![Exécution dans BlueJ](https://github.com/UCL-INGI/LFSAB1401/blob/master/images/bluej.png)
 
 
 Afin que mes tests deviennent plus portables, une [section](https://github.com/UCL-INGI/LFSAB1401/wiki/Conventions-utilis%C3%A9es) de ce manuel est dédié à montrer comment écrire le reste des classes requises en expliquant les conventions dont nous nous sommes servis pour cela. 
