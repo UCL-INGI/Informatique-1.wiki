@@ -621,3 +621,14 @@ problems:
         header: ''
 weight: 1.0
 ```
+Une petite modification de mon fichier MonExoStu.java sera necessaire avant de conclure. Elle est expliquée [ici](https://github.com/UCL-INGI/LFSAB1401/wiki/Conventions-utilis%C3%A9es#nommage-des-fichiers-classes-java) et va permettre à INGInious d'insérer la réponse de l'étudiant au bon endroit dans la classe MonExoStu.
+
+Les fichiers que j'aurais écrits à sauvegarder dans le présent répertoire github sont:
+
+- student/MonExo.java : méthode main...
+- student/MonExoVide.java : classe formatée pour INGInious
+- student/MonExoCorr.java : le corrigé
+- run : script bash
+- task.yaml : énoncé formaté pour INGInious
+
+N'hésitez-pas à parcourir le reste du wiki pour plus d'informations! :D
