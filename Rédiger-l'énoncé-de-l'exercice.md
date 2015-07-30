@@ -10,7 +10,7 @@ Voici comment le modifier:
 - Inutile de toucher aux autres balises.
 - Le texte de l'énoncé de l'exercice (sous la balise `context`) est écrit en langage [reStructuredText](http://docutils.sourceforge.net/docs/user/rst/quickref.html) (rst) :
   
-  "`::`" permet d'afficher un bloc de code. Le code doit  être séparé de "`::`" d'une ligne vide et être indenté par rapport à "`::`", comme ceci: 
+  "`::`" permet d'afficher un bloc de code. Le code doit  être séparé de "`::`" par une ligne vide et être indenté par rapport à "`::`", comme ceci: 
   
   ````
   :: 
