@@ -508,7 +508,7 @@ public class MonExoTests extends junit.framework.TestCase
 }
 
 ```
-##Je teste mes tests 
+###Je teste mes tests 
 
 Sur BlueJ, je teste mes tests afin d'être sûr qu'ils se comportent comme je le veux. J'introduis délibérément des erreurs...
 
@@ -574,7 +574,7 @@ je n'ai pas besoin de me servir de la classe ``Assert`` ni de mettre entre autre
 
 Un autre exemple de comment écrire un test pour un exercice donné se trouve dans la section disponible [ici](https://github.com/UCL-INGI/LFSAB1401/wiki/Conventions-utilis%C3%A9es#nommage-des-fichiers-classes-java).
 
-##J'adapte mon script
+###J'adapte mon script
 
 Je me rends [ici](https://github.com/UCL-INGI/LFSAB1401/wiki/Utilisation-du-script-bash-pour-INGInious#description-du-script-dex%C3%A9cution-des-test-) afin de comprendre comment intégrer tout cela à Inginious qui utilise un *scripts bash* pour faire tourner les tests. La bonne nouvelles c'est que la (presque) totalité du code m'est déjà fournie ! :). Tout ce que je dois faire c'est changer quelques variables du template (modèle) disponible [ici](https://github.com/UCL-INGI/LFSAB1401/blob/master/run) au début du fichier.
 
@@ -586,4 +586,38 @@ CORR=1
 # EXECCUSTOM vaut 0 si on n'exécute pas de script "custom" pour faire des vérifications supplémentaires
 EXECCUSTOM=0
 NEXERCICES=1
+```
+###Je découvre une méthode simple et intuitive de structurer un texte.
+
+Pour que INGInious comprenne comment vous voudriez afficher vos exerces, il faut lui fournir du YAML. Je peux consulter la section [Rédiger l'énoncé de l'exercice](https://github.com/UCL-INGI/LFSAB1401/wiki/R%C3%A9diger-l%27%C3%A9nonc%C3%A9-de-l%27exercice) pour mieux comprendre de quoi il s'agit.
+
+Mon énoncé du début se traduit donc comme suit, je mets le tout dans un fichier nommé *task.yaml*.
+accessible: true
+author: 'Prénom Nom'
+context: |-
+    Ecrivez **la signature** et **le corps** d’une methode baptisée
+    ``afficheMax`` qui prendre deux nombres entiers comme arguments et
+    affiche le plus grand de ces nombres. La spécification de cette
+    méthode est :
+
+```
+    .. code-block :: java
+
+    /∗∗
+        ∗ @pre -
+        ∗ @post affiche le maximum entre les nombres entiers a et b
+        ∗ /
+environment: java7
+limits:
+    memory: '100'
+    time: '30'
+    output: '2'
+name: 'Titre de Mon Exercice'
+problems:
+    q1:
+        language: java
+        name: ''
+        type: code
+        header: ''
+weight: 1.0
 ```
