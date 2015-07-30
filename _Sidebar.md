@@ -1,6 +1,6 @@
 **Table des matières**
 * [[Introduction]]
-* [[Suivez le guide!]]
+* [[Suivez le guide]]
 * [[Bonnes pratiques]]
 * [[JUnit]]
 * [[Conventions utilisées]]
