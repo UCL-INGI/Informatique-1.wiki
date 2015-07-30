@@ -592,6 +592,8 @@ NEXERCICES=1
 Pour que INGInious comprenne comment vous voudriez afficher vos exerces, il faut lui fournir du YAML. Je peux consulter la section [Rédiger l'énoncé de l'exercice](https://github.com/UCL-INGI/LFSAB1401/wiki/R%C3%A9diger-l%27%C3%A9nonc%C3%A9-de-l%27exercice) pour mieux comprendre de quoi il s'agit.
 
 Mon énoncé du début se traduit donc comme suit, je mets le tout dans un fichier nommé *task.yaml*.
+
+```
 accessible: true
 author: 'Prénom Nom'
 context: |-
@@ -599,8 +601,6 @@ context: |-
     ``afficheMax`` qui prendre deux nombres entiers comme arguments et
     affiche le plus grand de ces nombres. La spécification de cette
     méthode est :
-
-```
     .. code-block :: java
 
        /∗∗
