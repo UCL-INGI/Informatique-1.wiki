@@ -1,6 +1,4 @@
-Imaginez que vous soyiez dans cet état d'esprit : 
-
-"J'ai participé au cours LFSAB1401 et j'ai trouvé stimulante la réalisation des exercices en lignes sur le site du cours ou enore durant mon apprentissage personnel je suis tombé sur des colles que je trouverais intéressant de transformer en exercices pour la postérité."
+J'ai participé au cours LFSAB1401 et j'ai trouvé stimulante la réalisation des exercices en lignes sur le site du cours ou enore durant mon apprentissage personnel je suis tombé sur des colles que je trouverais intéressant de transformer en exercices pour la postérité.
 
 Cela peut être réalisé en suivant quelques étapes simples.
 
@@ -76,9 +74,9 @@ public class MonExoStu
 
 ###J'écris les classes de tests qui vont permettre de vérifier les résultats.
 
-A force d'écrire des tests des programmeurs en sont venus à la conclusion qu'il serait très utile de créer un outil spécifique pour cela.
+A force d'écrire des tests des programmeurs en sont venus à la conclusion qu'il serait très utile de créer un outil spécifique pour cela. Je décide de leur faire confiance :)
 
-L'emploi du framework JUnit à été vue en fin de quadrimestre. Il est possible pour moi d'écrire des tests sans mais m'en servir me facilitera énormément la tâche au final.
+L'emploi du framework JUnit à été vue en fin de quadrimestre.
 
 La première classe de test que j'écrit ressemble a priori à ceci :
 
@@ -94,8 +92,8 @@ import org.junit.Test;
  * afficheMax qui prend deux nombres entiers comme arguments
  * et affiche le plus grand de ces nombres.
  *
- * @auteur  (votre nom)
- * @version (la version ou une date)
+ * @auteur  (prénom nom)
+ * @version (version 1)
  */
 public class MonExoTests extends junit.framework.TestCase
 {
@@ -151,7 +149,6 @@ public class MonExoTests extends junit.framework.TestCase
     public void testCorrectnessWhenAGreaterThanB()
     {
     }
-
       
     /**
      * @pre gen est initilaisé
@@ -176,9 +173,9 @@ J'identifie trois situations lorsque une méthode doit calculer le maximum de de
 
 Il je ne trouve aucun entier en particulier qui dérroge à cet ensemble de situations.
 
-Losqu'on écrit des tests il est normal d'avoir parfois de longs noms de méthodes car lorsque seules les signatures de méthodes sont affichées à l'utilisateur il faut pouvoir donner un maximum d'informations sur ce que cette méthode a trouvé comme erreur. Mais dans une situation "normale" de programmation cela serait plutôt un mauvais choix de conception.
+Losqu'on écrit des tests il est normal d'avoir parfois de longs noms de méthodes car lorsque seules les signatures de méthodes sont affichées à l'utilisateur il faut pouvoir donner un maximum d'informations sur ce que cette méthode a trouvé comme erreur. Mais dans une situation "normale" de programmation cela serait plutôt un piètre choix de conception.
 
-Concernant les variables de classe, l'objet ``Random`` va m'aider aider à rendre les tests plus "vivants". Une utilité secondiare pourra aussi être d'empècher l'étudiant de deviner les valeurs de test ou (très secondairement) de me faire découvrir des situations spécifiques à tester auquelles je n'avais pas pensé.
+Concernant les variables de classe, l'objet ``Random`` va m'aider à rendre les tests plus "vivants". Une utilité secondiare pourra aussi être d'empècher l'étudiant de deviner les valeurs de test ou (très secondairement) de me faire découvrir des situations spécifiques à tester auquelles je n'avais pas encore pensé.
 
 Les paramètres ``a`` et ``b`` à passer à la méthode à vérifier, les classes ``monExoStu`` ``monExoCorr`` qui contiennent la réponse de l'étudiant et le corrigé de l'exercice ainsi que des variables qui contiendront les valeur renvoyées sont également mis en varibles de classe.
 
@@ -303,15 +300,16 @@ Je voudrais vérifier que le code de l'étudiant et le code du corrigé imprimen
 
 La méthode ``nextInt()`` est l'une des méthodes rendues disponibles par le générateur pour créer des valeurs entières alétoires. Je génère donc des valeurs jusqu'à ce qu'elles respectent mes spécifications pour ``a`` et ``b``.
 
-Mais ma classe test ne peut pas encore être exécutée car en vrai une méthode assertPrintsRightAnswer() n'existe pas. Toutefois, comme vous aurez pu le remarquer en programmation, tout ce dont on a besin et qui n'existe pas on le crée :
+Mais ma classe test ne peut pas encore être exécutée car en vrai une méthode assertPrintsRightAnswer() n'existe pas. Toutefois, comme vous aurez pu le remarquer en programmation, tout ce dont on a besin et qui n'existe pas n'attend que d'être crée :
 
 ```java
 	/**
 	 * @pre -
 	 * @post -
 	 */
-	private void assertPrintsRightAnswer() {
-	
+	private void assertPrintsRightAnswer() 
+	{
+	        //initialisations
 			baos1 = new ByteArrayOutputStream();
 			baos2 = new ByteArrayOutputStream();
 			ps1 = new PrintStream(baos1);
@@ -344,8 +342,7 @@ Mais ma classe test ne peut pas encore être exécutée car en vrai une méthode
 					"\nLa réponse attendue : "+rep1, rep1.equals(rep2));
 		}
 ```
-
-Cette méthode auxiliaire détourne ce que l'exécution du code des exercices afficherait à l'écran et et le met dans les variables ``rep1`` et ``rep2``. Elle compare ensite à l'aide de la méthode equals le contenu des deux String et lance une exception de type AssertionError si le contenu n'est pas le même. Vous n'avez pas ) comprendre le contenu de cette méthode en détails jusqu'à l'appel de la méthode ``asssertTrue()``. La section !!!lien!!! vous parles d'autres méthodes utiles disponibles.
+Cette méthode auxiliaire détourne les Strings que l'exécution du code des deux exercices afficherait à l'écran et les met dans les variables ``rep1`` et ``rep2``. Elle compare ensite à l'aide de la méthode equals le contenu des deux String et lance une exception de type ``AssertionError`` si le contenu n'est pas le même. Vous n'avez pas à comprendre le contenu de cette méthode en détails jusqu'à l'appel de la méthode ``asssertTrue()``. La section **!!!lien!!!** vous parles d'autres méthodes utiles disponibles dans JUnit.
 
 Le rendu final de ma classe est le suivant:
 
@@ -503,7 +500,9 @@ public class MonExoTests extends junit.framework.TestCase
 }
 ```
 
-En utilisant les fonctionalités de BlueJ afin d'écrire ces tests, BlueJ s'est chargé lui-même de mettre en place le reste des classes nécessaires. Afin que mes tests deviennent plus portables, la section **!!!lien!!!** vous montre comment écrire le reste des classes requises. La sections **!!!lien!!!** explique les conventions que nous avons utilisées pou cela. Dans mon cas, il faudra juste une classe MonExo qui contiendra la méthode main qui fera tourner les tests et qui récupèrera les résultats:
+En utilisant les fonctionalités de BlueJ afin d'écrire ces tests, BlueJ s'est chargé lui-même de mettre en place le reste des classes nécessaires. 
+
+Afin que mes tests deviennent plus portables, la section **!!!lien!!!** vous montre comment écrire le reste des classes requises. La sections **!!!lien!!!** explique les conventions que nous avons utilisées pou cela. Dans mon cas, il faudra juste une classe MonExo qui contiendra la méthode main qui fera tourner les tests et qui récupèrera les résultats:
 ```java
 package student;
 
@@ -554,5 +553,9 @@ public class MonExo
 	}
 }
 ```
-Vous remarquerez que grace à l'exrension de la classe ``TestCase``
+Vous remarquerez que grace à l'exrension de la classe ``TestCase``,
 je n'ai pas besoin de me servir de la classe ``Assert`` ni de mettre entre autres les annotations ``@Test`` au dessus des méthodes.
+
+[Exécution dans BlueJ][]
+
+Un autre exemple de comment écrire un test pour un exercice donné se trouve dans la section **lien**.
