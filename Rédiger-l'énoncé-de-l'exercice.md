@@ -12,7 +12,7 @@ Voici comment le modifier:
   
   "`::`" permet d'afficher un bloc de code. Le code doit  être séparé de "`::`" par une ligne vide et être indenté par rapport à "`::`", comme ceci: 
   
-  ````
+  ````rst
   :: 
     
      ceci sera écrit
@@ -24,7 +24,7 @@ Voici comment le modifier:
 
    "`.. code-block:: java`" correspond à "`::`" mais avec la précision qu'il doit le mettre en couleur en fonction de la syntaxe java. Exemple d'utilisation: 
 
-  ````
+  ````rst
   .. code-block:: java
     
      ceci sera écrit
