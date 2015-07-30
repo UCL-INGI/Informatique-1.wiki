@@ -33,3 +33,5 @@ Voici comment le modifier:
   mais ceci ne le sera plus
 
   ````
+
+En ce qui concerne le [template](https://github.com/UCL-INGI/LFSAB1401/blob/master/template_task.yaml) que l'on vous fournit, vous pouvez voir ce qu'il donne une fois lu par INGInious à [cette adresse](https://inginious.info.ucl.ac.be/course/LFSAB1401/m4dem3)
