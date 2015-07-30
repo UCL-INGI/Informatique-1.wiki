@@ -126,8 +126,10 @@ Ce fichier aura comme nom le nom du fichier principal, avec le suffixe "`Vide`",
 
 Voici un exemple des fichiers à fournir, pour que vous compreniez mieux :
 
--   Fichier M1Q7.java, trouvable **ICI** *insérer lien*
--   Fichier M1Q7Stu.java, trouvable **ICI** *insérer lien*
--   Fichier M1Q7Vide.java, trouvable **ICI** *insérer lien*
+-   Fichier M1Q7.java, trouvable **[ICI](https://github.com/UCL-INGI/LFSAB1401/blob/master/Mission2/demarrage/m2dem7/student/M1Q7.java)**.
+-   Fichier M1Q7Stu.java, trouvable **[ICI](https://github.com/UCL-INGI/LFSAB1401/blob/master/Mission2/demarrage/m2dem7/student/M1Q7Stu.java)**.
+-   Fichier M1Q7Vide.java, trouvable **[ICI](https://github.com/UCL-INGI/LFSAB1401/blob/master/Mission2/demarrage/m2dem7/student/M1Q7Vide.java)**.
 
+
+N'oubliez pas que le fichier "`Stu`" n'est pas nécessaire pour INGInious car il va en créer un lui-même contenant la réponse de l'étudiant. Il est surtout là pour tester vos tests sur votre ordinateur et s'assurer qu'il est possible de répondre à la question.
 Le template du script prévoir encore l'ajout éventuel d'un quatrième fichier java, au cas où vous voudriez par exemple exécuter une méthode contenant la version correcte de la réponse à l'exercice, pour comparer avec celle que l'étudiant à écrite. Cette troisième classe aura le même nom que la classe principale, mais avec le suffixe "`Corr`". La classe s'appellera donc `ClasseInginiousCorr` et le fichier du code source devra alors s'appeler `ClasseInginiousCorr.java`.
