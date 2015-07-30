@@ -132,4 +132,5 @@ Voici un exemple des fichiers à fournir, pour que vous compreniez mieux :
 
 
 N'oubliez pas que le fichier "`Stu`" n'est pas nécessaire pour INGInious car il va en créer un lui-même contenant la réponse de l'étudiant. Il est surtout là pour tester vos tests sur votre ordinateur et s'assurer qu'il est possible de répondre à la question.
+
 Le template du script prévoir encore l'ajout éventuel d'un quatrième fichier java, au cas où vous voudriez par exemple exécuter une méthode contenant la version correcte de la réponse à l'exercice, pour comparer avec celle que l'étudiant à écrite. Cette troisième classe aura le même nom que la classe principale, mais avec le suffixe "`Corr`". La classe s'appellera donc `ClasseInginiousCorr` et le fichier du code source devra alors s'appeler `ClasseInginiousCorr.java`.
