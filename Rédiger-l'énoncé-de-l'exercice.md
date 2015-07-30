@@ -14,8 +14,8 @@ Voici comment le modifier:
  ````
  :: 
     
-   ceci sera écrit
-   sous forme de code
+    ceci sera écrit
+    sous forme de code
 
  mais ceci ne le sera plus
 
