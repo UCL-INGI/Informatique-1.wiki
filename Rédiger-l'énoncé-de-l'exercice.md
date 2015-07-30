@@ -9,26 +9,27 @@ Voici comment le modifier:
 - Sous la balise `q1`, complétez les balises nécessaires (`name` correspond au titre de la sous-question, `header` à un court énoncé de celle-ci).  
 - Inutile de toucher aux autres balises.
 - Le texte de l'énoncé de l'exercice (sous la balise `context`) est écrit en langage [reStructuredText](http://docutils.sourceforge.net/docs/user/rst/quickref.html) (rst) :
+  
   "`::`" permet d'afficher un bloc de code. Le code doit  être séparé de "`::`" d'une ligne vide et être indenté par rapport à "`::`", comme ceci: 
   
- ````
- :: 
+  ````
+  :: 
     
-    ceci sera écrit
-    sous forme de code
+     ceci sera écrit
+     sous forme de code
 
- mais ceci ne le sera plus
+  mais ceci ne le sera plus
 
- ````
+  ````
 
-  "`.. code-block:: java`" correspond à "`::`" mais avec la précision qu'il doit le mettre en couleur en fonction de la syntaxe java. Exemple d'utilisation: 
+   "`.. code-block:: java`" correspond à "`::`" mais avec la précision qu'il doit le mettre en couleur en fonction de la syntaxe java. Exemple d'utilisation: 
 
- ````
- .. code-block:: java
+  ````
+  .. code-block:: java
     
-    ceci sera écrit
-    sous forme de code en java
+     ceci sera écrit
+     sous forme de code en java
 
- mais ceci ne le sera plus
+  mais ceci ne le sera plus
 
- ````
+  ````
