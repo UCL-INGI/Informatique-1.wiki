@@ -1,1 +1,11 @@
-Welcome to the LFSAB1401 wiki!
+Bienvenue sur le Wiki des exercices INGInious du cours de java LFSAB1401/LSINF1101. Ce wiki contient des explications sur la façon dont sont créés ces exercices et des explications qui vous permettront de soumettre les vôtres.
+
+Voici la table des matières: 
+
+* [[Introduction]]
+* [[Suivez le guide]]
+* [[Bonnes pratiques]]
+* [[JUnit]]
+* [[Conventions utilisées]]
+* [[Utilisation du script bash pour INGInious]]
+* [[Publier des exercices]]
