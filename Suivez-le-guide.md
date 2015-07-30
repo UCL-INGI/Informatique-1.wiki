@@ -1,4 +1,4 @@
-Imaginez que vous soyiez dans cet état d'esprit : 
+Imaginez que vous soyez dans cet état d'esprit : 
 
 *"J'ai participé au cours LFSAB1401 et j'ai trouvé stimulante la réalisation des exercices en lignes sur le site du cours ou encore durant mon apprentissage personnel je suis tombé sur des colles que je trouverais intéressant de transformer en exercices pour la postérité."*
 
@@ -8,7 +8,7 @@ Cela peut être réalisé en suivant quelques étapes simples.
 
 Par exemple,
 
-*"Écrivez la signature et le corps d’une methode baptisée afficheMax qui prend deux nombres entiers comme arguments et affiche le plus grand de ces nombres. La spécification de cette méthode est :"*
+*"Écrivez la signature et le corps d’une méthode baptisée afficheMax qui prend deux nombres entiers comme arguments et affiche le plus grand de ces nombres. La spécification de cette méthode est :"*
 
 ```java
    /**
@@ -89,7 +89,7 @@ Je ne trouve aucun entier en particulier qui déroge à l'une de ces situations:
 
 A force d'écrire des tests les programmeurs en sont venus à la conclusion qu'il serait très utile d'avoir un outil spécifique pour cela. Je décide de leur faire confiance :)
 
-L'emploi du framework JUnit à été vue en fin de quadrimestre.
+L'emploi du framework JUnit à été vu en fin de quadrimestre.
 
 La première classe de test que j'écris ressemble a priori à ceci :
 
@@ -597,7 +597,7 @@ Mon énoncé du début se traduit donc comme suit, je mets le tout dans un fichi
 accessible: true
 author: 'Prénom Nom'
 context: |-
-    Ecrivez **la signature** et **le corps** d’une methode baptisée
+    Écrivez **la signature** et **le corps** d’une méthode baptisée
     ``afficheMax`` qui prendre deux nombres entiers comme arguments et
     affiche le plus grand de ces nombres. La spécification de cette
     méthode est :
@@ -621,7 +621,7 @@ problems:
         header: ''
 weight: 1.0
 ```
-Une petite modification de mon fichier MonExoStu.java sera necessaire avant de conclure. Elle est expliquée [ici](https://github.com/UCL-INGI/LFSAB1401/wiki/Conventions-utilis%C3%A9es#nommage-des-fichiers-classes-java) et va permettre à INGInious d'insérer la réponse de l'étudiant au bon endroit dans la classe MonExoStu.
+Une petite modification de mon fichier MonExoStu.java sera nécessaire avant de conclure. Elle est expliquée [ici](https://github.com/UCL-INGI/LFSAB1401/wiki/Conventions-utilis%C3%A9es#nommage-des-fichiers-classes-java) et va permettre à INGInious d'insérer la réponse de l'étudiant au bon endroit dans la classe MonExoStu.
 
 Les fichiers que j'aurais écrits à sauvegarder dans le présent répertoire github sont:
 
