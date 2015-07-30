@@ -73,6 +73,17 @@ public class MonExoStu
     }
 }
 ```
+###Je prends un café et je pense à ce qu'il faut tester
+
+Un bon entrainement que fait faire l'écriture de tests est "imaginer" le comportement d'un bout de code informatique dans différentes situations et déterminer lesquelles ce ces situations seraient les plus intéressantes à vérifer. C'est une compétence à part entière à développer.
+
+J'ai identifié trois situations lorsque une méthode doit calculer le maximum de deux entiers donnés:
+
+- les deux entiers sont égaux
+- le premier est plus grand que le second
+- le second est plus grand que le premier
+
+Je ne trouve aucun entier en particulier qui dérroge à cet ensemble de situations.
 
 ###J'écris les classes de tests qui vont permettre de vérifier les résultats.
 
@@ -163,22 +174,11 @@ public class MonExoTests extends junit.framework.TestCase
 ```
 J'ai écrit le squelette d'un ``TestCase`` avec trois tests qui représentent *indépendamment* trois situations dans lesquelles la question de mon énoncé pourrait être posée.
 
-*L'un des talents que cela développe d'écrire des tests est "d'imaginer" le comportement d'un bout de code informatique dans différentes situations données et de déterminer lesquelles ce ces situations sont les plus intéressantes à vérifer.*
-
-
-J'identifie trois situations lorsque une méthode doit calculer le maximum de deux entiers donnés:
-
-- les deux entiers sont égaux
-- le premier est plus grand que le second
-- le second est plus grand que le premier
-
-Il je ne trouve aucun entier en particulier qui dérroge à cet ensemble de situations.
-
 Losqu'on écrit des tests il est normal d'avoir parfois de longs noms de méthodes car lorsque seules les signatures de méthodes sont affichées à l'utilisateur il faut pouvoir donner un maximum d'informations sur ce que cette méthode a trouvé comme erreur. Mais dans une situation "normale" de programmation cela serait plutôt un piètre choix de conception.
 
-Concernant les variables de classe, l'objet ``Random`` va m'aider à rendre les tests plus "vivants". Une utilité secondiare pourra aussi être d'empècher l'étudiant de deviner les valeurs de test ou (très secondairement) de me faire découvrir des situations spécifiques à tester auquelles je n'avais pas encore pensé.
+Concernant les variables de classe, l'objet ``Random`` va m'aider à rendre les tests plus "vivants". Une utilité secondiare pourra être d'empècher l'étudiant de deviner les valeurs de test ou de les coder en dur par erreur.
 
-Les paramètres ``a`` et ``b`` à passer à la méthode à vérifier, les classes ``monExoStu`` ``monExoCorr`` qui contiennent la réponse de l'étudiant et le corrigé de l'exercice ainsi que des variables qui contiendront les valeur renvoyées sont également mis en varibles de classe.
+Les paramètres ``a`` et ``b`` à passer à la méthode à vérifier, les objets ``monExoStu`` ``monExoCorr`` qui contiennent la réponse de l'étudiant et le corrigé de l'exercice ainsi que des variables qui contiendront les valeurs renvoyées sont également des varibles de classe.
 
 
 Il va me falloir ensuite mettre un contenu à mes méthodes de test. En simple, ce que je voudrais faire c'est ceci:
@@ -301,7 +301,7 @@ Je voudrais vérifier que le code de l'étudiant et le code du corrigé imprimen
 
 La méthode ``nextInt()`` est l'une des méthodes rendues disponibles par le générateur pour créer des valeurs entières aléatoires. Je génère donc des valeurs jusqu'à ce qu'elles respectent mes spécifications pour ``a`` et ``b``.
 
-Mais ma classe test ne peut pas encore être exécutée car en vrai une méthode assertPrintsRightAnswer() n'existe pas. Toutefois, comme vous aurez pu le remarquer en programmation, tout ce dont on a besin et qui n'existe pas n'attend que d'être crée :
+Mais ma classe test ne peut pas encore être exécutée car en vrai une méthode ``assertPrintsRightAnswer()`` n'existe pas. Toutefois, comme vous aurez pu le remarquer, en programmation tout ce dont on a besin et qui n'existe pas n'attend que d'être crée :
 
 ```java
 	/**
@@ -315,7 +315,7 @@ Mais ma classe test ne peut pas encore être exécutée car en vrai une méthode
 			baos2 = new ByteArrayOutputStream();
 			ps1 = new PrintStream(baos1);
 			ps2 = new PrintStream(baos2);
-			// suaver le flux normal
+			// sauver le flux normal
 			PrintStream old = System.out;
 			// dire à java qu'il faut utiliser mon flux
 			System.setOut(ps1);
@@ -343,7 +343,7 @@ Mais ma classe test ne peut pas encore être exécutée car en vrai une méthode
 					"\nLa réponse attendue : "+rep1, rep1.equals(rep2));
 		}
 ```
-Cette méthode auxiliaire détourne les Strings que l'exécution du code des deux exercices afficherait à l'écran et les met dans les variables ``rep1`` et ``rep2``. Elle compare ensite à l'aide de la méthode equals le contenu des deux String et lance une exception de type ``AssertionError`` si le contenu n'est pas le même. Vous n'avez pas à comprendre le contenu de cette méthode en détails jusqu'à l'appel de la méthode ``asssertTrue()``. La section [JUnit](https://github.com/UCL-INGI/LFSAB1401/wiki/JUnit#m%C3%A9thodes-de-junit) vous parles d'autres méthodes utiles disponibles.
+Cette méthode auxiliaire détourne les Strings que l'exécution du code des deux exercices afficherait à l'écran et les met dans les variables ``rep1`` et ``rep2``. Elle compare ensite à l'aide de la méthode equals le contenu des deux String et lance une exception de type ``AssertionError`` si le contenu n'est pas le même. Vous n'avez pas à comprendre le contenu de cette méthode en détails jusqu'à l'appel de la méthode ``asssertTrue()``. La section [JUnit](https://github.com/UCL-INGI/LFSAB1401/wiki/JUnit#m%C3%A9thodes-de-junit) vous parle d'autres méthodes d'assertions utilisables.
 
 Le rendu final de ma classe est le suivant:
 
@@ -388,7 +388,7 @@ public class MonExoTests extends junit.framework.TestCase
 
     
     /**
-     * Constructeur par défaut de la classe MonExoTests extends juint.framework.TestCase
+     * Constructeur par défaut de la classe MonExoTests
      */
     public MonExoTests()
     {
@@ -500,10 +500,11 @@ public class MonExoTests extends junit.framework.TestCase
 	}
 }
 ```
+Je "teste mes tests" afin d'être sur qu'ils se comportent comme je le veux. J'introduis délibérément des erreurs...
 
 En utilisant les fonctionalités de BlueJ afin d'écrire ces tests, BlueJ s'est chargé lui-même de mettre en place le reste des classes nécessaires. 
 
-[Exécution dans BlueJ][]
+![Exécution dans BlueJ][https://github.com/UCL-INGI/LFSAB1401/blob/master/images/bluej.png]
 
 
 Afin que mes tests deviennent plus portables, une [section](https://github.com/UCL-INGI/LFSAB1401/wiki/Conventions-utilis%C3%A9es) de ce manuel est dédié à montrer comment écrire le reste des classes requises en expliquant les conventions dont nous nous sommes servis pour cela. 
