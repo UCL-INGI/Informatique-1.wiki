@@ -75,7 +75,7 @@ public class MonExoStu
 ```
 ###Je prends un café et je pense à ce qu'il faut tester
 
-Un bon entrainement que fait faire l'écriture de tests est "imaginer" le comportement d'un bout de code informatique dans différentes situations et déterminer lesquelles ce ces situations seraient les plus intéressantes à vérifer. C'est une compétence à part entière à développer.
+Un bon entrainement que permet l'écriture de tests est "imaginer" le comportement d'un bout de code informatique dans différentes situations et déterminer lesquelles ce ces situations seraient les plus intéressantes à vérifer. C'est une compétence à part entière.
 
 J'ai identifié trois situations lorsque une méthode doit calculer le maximum de deux entiers donnés:
 
@@ -83,11 +83,11 @@ J'ai identifié trois situations lorsque une méthode doit calculer le maximum d
 - le premier est plus grand que le second
 - le second est plus grand que le premier
 
-Je ne trouve aucun entier en particulier qui dérroge à cet ensemble de situations.
+Je ne trouve aucun entier en particulier qui dérroge à l'une de ces situations. Les paramètres dans mon cas ne peuvent pas être égaux à ``null`` et toute valeur entière tombera dans l'un de ces trois cas.
 
 ###J'écris les classes de tests qui vont permettre de vérifier les résultats.
 
-A force d'écrire des tests des programmeurs en sont venus à la conclusion qu'il serait très utile de créer un outil spécifique pour cela. Je décide de leur faire confiance :)
+A force d'écrire des tests les programmeurs en sont venus à la conclusion qu'il serait très utile d'avoir un outil spécifique pour cela. Je décide de leur faire confiance :)
 
 L'emploi du framework JUnit à été vue en fin de quadrimestre.
 
@@ -172,14 +172,13 @@ public class MonExoTests extends junit.framework.TestCase
     }
 }
 ```
-J'ai écrit le squelette d'un ``TestCase`` avec trois tests qui représentent *indépendamment* trois situations dans lesquelles la question de mon énoncé pourrait être posée.
+J'ai écrit le squelette d'un ``TestCase`` avec trois tests qui représentent *indépendamment* trois situations dans lesquelles la question de mon énoncé pourrait être posée. J'aurais pu choisir plusieurs autres manières d'écrire ma classe. Par exemple, ne choisir a et b au hasard qu'une seule fois pour les trois cas, mettre les trois cas dans une seule méthode de test...
 
 Losqu'on écrit des tests il est normal d'avoir parfois de longs noms de méthodes car lorsque seules les signatures de méthodes sont affichées à l'utilisateur il faut pouvoir donner un maximum d'informations sur ce que cette méthode a trouvé comme erreur. Mais dans une situation "normale" de programmation cela serait plutôt un piètre choix de conception.
 
-Concernant les variables de classe, l'objet ``Random`` va m'aider à rendre les tests plus "vivants". Une utilité secondiare pourra être d'empècher l'étudiant de deviner les valeurs de test ou de les coder en dur par erreur.
+Concernant les attributs de la classe, l'objet de type ``Random`` va m'aider à rendre les tests plus "vivants" en produisant des valeurs aléatoires. Une utilité secondiare pourra être réduire la probabilité que l'étudiant devine les valeurs de test ou les code en dur par erreur dans son propre code.
 
-Les paramètres ``a`` et ``b`` à passer à la méthode à vérifier, les objets ``monExoStu`` ``monExoCorr`` qui contiennent la réponse de l'étudiant et le corrigé de l'exercice ainsi que des variables qui contiendront les valeurs renvoyées sont également des varibles de classe.
-
+Les paramètres ``a`` et ``b`` à passer à la méthode qui est testée, les objets ``monExoStu`` ``monExoCorr`` qui contiennent la réponse de l'étudiant et le corrigé de l'exercice ainsi que des variables ``rep1`` et ``rep2`` qui contiendront les valeurs renvoyées sont aussi des attributs de la classe.
 
 Il va me falloir ensuite mettre un contenu à mes méthodes de test. En simple, ce que je voudrais faire c'est ceci:
 
@@ -297,11 +296,11 @@ public class MonExoTests extends junit.framework.TestCase
     }
 }
 ```
-Je voudrais vérifier que le code de l'étudiant et le code du corrigé impriment bien la même réponse à l'écran en me servant des assertions de JUnit.
+Je voudrais vérifier que le code de l'étudiant d'une part et le code du corrigé d'autre part impriment bien la même réponse à l'écran en me servant des assertions de JUnit.
 
 La méthode ``nextInt()`` est l'une des méthodes rendues disponibles par le générateur pour créer des valeurs entières aléatoires. Je génère donc des valeurs jusqu'à ce qu'elles respectent mes spécifications pour ``a`` et ``b``.
 
-Mais ma classe test ne peut pas encore être exécutée car en vrai une méthode ``assertPrintsRightAnswer()`` n'existe pas. Toutefois, comme vous aurez pu le remarquer, en programmation tout ce dont on a besin et qui n'existe pas n'attend que d'être crée :
+Cependant, ma classe test ne peut pas encore être exécutée car en vrai une méthode ``assertPrintsRightAnswer()`` n'existe pas. Toutefois, comme vous aurez pu le remarquer, en programmation tout ce dont on a besin et qui n'existe pas n'attend que d'être crée :
 
 ```java
 	/**
@@ -311,39 +310,45 @@ Mais ma classe test ne peut pas encore être exécutée car en vrai une méthode
 	private void assertPrintsRightAnswer() 
 	{
 	        //initialisations
-			baos1 = new ByteArrayOutputStream();
-			baos2 = new ByteArrayOutputStream();
-			ps1 = new PrintStream(baos1);
-			ps2 = new PrintStream(baos2);
-			// sauver le flux normal
-			PrintStream old = System.out;
-			// dire à java qu'il faut utiliser mon flux
-			System.setOut(ps1);
-			// exécution du code correct
-			m3q4corr.afficheMax(a, b);
-			//changer à nouveau le flux
-			System.out.flush();
-			System.setOut(ps2);
-			try{
-				m3q4stu.afficheMax(a, b);
-			}
-			catch(Throwable e){
-				fail("Vous effectuez une opération "
-						+ "illégale dans votre code: "+e.getMessage());
-			}
+		baos1 = new ByteArrayOutputStream();
+		baos2 = new ByteArrayOutputStream();
+		ps1 = new PrintStream(baos1);
+		ps2 = new PrintStream(baos2);
+		// sauver le flux normal
+		PrintStream old = System.out;
+		// dire à java qu'il faut utiliser mon flux
+		System.setOut(ps1);
+		// exécution du code correct
+		monExoCorr.afficheMax(a, b);
+		//changer à nouveau le flux
+		System.out.flush();
+		System.setOut(ps2);
+		try{
+			monExoStu.afficheMax(a, b);
+		}
+		catch(Throwable e){
+			fail("Vous effectuez une opération "
+				+ "illégale dans votre code: "+e.getMessage());
+		}
 			// Remettre les choses en place 
-			System.out.flush();
-			System.setOut(old);
-			//Récupérerles réponses
-			rep1 = baos1.toString();
-			rep2 = baos2.toString();
-			//effectuer la vérifiaction
-			assertTrue("Votre réponse n'est pas la réponse attendue."
-					+ "\nVotre réponse: "+rep2+
-					"\nLa réponse attendue : "+rep1, rep1.equals(rep2));
+		System.out.flush();
+		System.setOut(old);
+		//Récupérerles réponses
+		rep1 = baos1.toString();
+		rep2 = baos2.toString();
+		//effectuer la vérifiaction
+		assertTrue("Votre réponse n'est pas la réponse attendue."
+			+ "\nVotre réponse: "+rep2+
+			"\nLa réponse attendue : "+rep1, rep1.equals(rep2));
 		}
 ```
-Cette méthode auxiliaire détourne les Strings que l'exécution du code des deux exercices afficherait à l'écran et les met dans les variables ``rep1`` et ``rep2``. Elle compare ensite à l'aide de la méthode equals le contenu des deux String et lance une exception de type ``AssertionError`` si le contenu n'est pas le même. Vous n'avez pas à comprendre le contenu de cette méthode en détails jusqu'à l'appel de la méthode ``asssertTrue()``. La section [JUnit](https://github.com/UCL-INGI/LFSAB1401/wiki/JUnit#m%C3%A9thodes-de-junit) vous parle d'autres méthodes d'assertions utilisables.
+Cette méthode auxiliaire détourne les Strings que l'exécution du code des deux exercices afficherait à l'écran et les met dans les variables ``rep1`` et ``rep2``. Elle compare ensite à l'aide de la méthode equals le contenu des deux String et lance une exception de type ``AssertionError`` si le contenu n'est pas le même. Vous ne devez pas comprendre de cette méthode en détails jusqu'à l'appel de la méthode ``asssertTrue()``. Les lignes les plus importantes sont:
+- ``monExoCorr.afficheMax(a, b);``
+- ``monExoStu.afficheMax(a, b);``
+- ``fail("Vous effectuez une opération illégale dans votre code: "+e.getMessage());``
+- ``assertTrue("Votre réponse n'est pas la réponse attendue. \nVotre réponse: "+rep2+
+			"\nLa réponse attendue : "+rep1, rep1.equals(rep2));``
+ La section [JUnit](https://github.com/UCL-INGI/LFSAB1401/wiki/JUnit#m%C3%A9thodes-de-junit) vous parle d'autres méthodes d'assertions utilisables.
 
 Le rendu final de ma classe est le suivant:
 
