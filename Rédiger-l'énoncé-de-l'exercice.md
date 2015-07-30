@@ -15,7 +15,7 @@ Voici comment le modifier:
  :: 
     
    ceci sera écrit
-   sous forme de code
+    sous forme de code
 
  mais ceci ne le sera plus
 
