@@ -1,0 +1,14 @@
+Pour que l'exercice soit utilisable sur INGINnious, il faut aussi rédiger l'énoncé. Les énoncés des tâches sur INGInious se font dans un fichier `.yaml`. Le YAML est un langage simple permettant de formater du texte ce qui permet par après de le parser facilement. Nous vous fournissons un template du fichier .yaml que vous devrez juste remplir avec l'énoncé dela tâche. Ce fichier est diponible [ICI](https://github.com/UCL-INGI/LFSAB1401/blob/master/template_task.yaml) et devra absolument se nommer **task.yaml** pour que INGInious l'exécute.
+
+Voici comment le modifier:
+
+- Écrivez votre nom derrière la balise "author"
+- Écrivez le nom de la tâche entre simples guillements ( ' )  derrière la balise "name"
+- Écrivez l'énoncé de l'exercice sous la balise "context". N'oubliez pas d'indenter tout votre texte par rapport à la balise.
+- Sous la balise "problems", écrivez une nouvelle balise "q1" qui corresond à votre sous-question, indentée par rapport à la balise "problems"
+- Sous la balise "q1", complétez les balises nécessaires ("name" correspond au titre de la sous-question, "header" à un court énoncé de celle-ci).  
+- Inutile de toucher aux autres balises.
+- Le texte de l'énoncé de l'exercice (sous la balise "context") est écrit en langage [reStructuredText](http://docutils.sourceforge.net/docs/user/rst/quickref.html) (rst) :
+  "::" permet d'afficher un bloc de code. Le code doit  être séparé de "::" d'une ligne vide et être indenté par rapport à "::"
+ 
+  ".. code-block:: java correspond à "::" mais avec la précision qu'il doit le mettre en couleur en fonction de la syntaxe java
