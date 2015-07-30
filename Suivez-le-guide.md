@@ -48,7 +48,7 @@ public class MonExoCorr
 }
 ```
 
-J'écris aussi une réplique de la classe MonExoCorr nommé MonExoStu qui outre le nom contient exactement le même code:
+J'écris aussi une réplique de la classe MonExoCorr nommée MonExoStu qui outre le nom contient exactement le même code:
 
 ```java
 package student;
@@ -83,7 +83,7 @@ J'ai identifié trois situations lorsque une méthode doit calculer le maximum d
 - le premier est plus grand que le second
 - le second est plus grand que le premier
 
-Je ne trouve aucun entier en particulier qui déroge à l'une de ces situations. Les paramètres dans mon cas ne peuvent pas être égaux à ``null`` et toute valeur entière tombera dans l'un de ces trois cas.
+Je ne trouve aucun entier en particulier qui déroge à l'une de ces situations: les paramètres dans mon cas ne peuvent pas être égaux à ``null`` et toute valeur entière tombera dans l'un de ces trois cas.
 
 ###J'écris les classes de tests qui vont permettre de vérifier les résultats.
 
@@ -172,13 +172,15 @@ public class MonExoTests extends junit.framework.TestCase
     }
 }
 ```
-J'ai écrit le squelette d'un ``TestCase`` avec trois tests qui représentent *indépendamment* trois situations dans lesquelles la question de mon énoncé pourrait être posée. J'aurais pu choisir plusieurs autres manières d'écrire ma classe. Par exemple, ne choisir a et b au hasard qu'une seule fois pour les trois cas, mettre les trois cas dans une seule méthode de test...
+J'ai écrit le squelette d'un ``TestCase`` avec trois tests qui représentent **indépendamment** trois situations dans lesquelles la question de mon énoncé pourrait être posée.
 
-Lorsqu'on écrit des tests il est normal d'avoir parfois de longs noms de méthodes car lorsque seules les signatures de méthodes sont affichées à l'utilisateur il faut pouvoir donner un maximum d'informations sur ce que cette méthode a trouvé comme erreur. Mais dans une situation "normale" de programmation cela serait plutôt un piètre choix de conception.
+J'aurais pu choisir plusieurs autres manières d'écrire ma classe. Par exemple, ne choisir qu'une seule fois ``a`` et ``b`` au hasard pour les trois cas, mettre les trois cas dans une seule méthode de test, faire deux méthodes de test au lieu de trois...
 
-Concernant les attributs de la classe, l'objet de type ``Random`` va m'aider à rendre les tests plus "vivants" en produisant des valeurs aléatoires. Une utilité secondaire pourra être réduire la probabilité que l'étudiant devine les valeurs de test ou les code en dur par erreur dans son propre code.
+Lorsqu'on écrit des tests il est normal d'avoir parfois de longs noms de méthodes car lorsque seules les signatures de méthodes sont affichées à l'utilisateur il faut pouvoir donner un maximum d'informations sur ce que cette méthode a trouvé comme erreur ( dans une situation "normale" de programmation cela serait plutôt un piètre choix de conception).
 
-Les paramètres ``a`` et ``b`` à passer à la méthode qui est testée, les objets ``monExoStu`` ``monExoCorr`` qui contiennent la réponse de l'étudiant et le corrigé de l'exercice ainsi que des variables ``rep1`` et ``rep2`` qui contiendront les valeurs renvoyées sont aussi des attributs de la classe.
+Concernant les attributs de la classe, l'objet de type ``Random`` va m'aider à rendre les tests plus "vivants" en produisant des valeurs aléatoires cela n'est pas indispensable mais aide à réduire la probabilité que par exemple l'étudiant devine les valeurs de test ou les code en dur par erreur dans son propre code.
+
+Les paramètres ``a`` et ``b`` à passer à la méthode qui est testée, les objets ``monExoStu`` ``monExoCorr`` qui contiennent la réponse de l'étudiant et le corrigé de l'exercice ainsi que des variables ``rep1`` et ``rep2`` qui contiendront les valeurs imprimées sont aussi des attributs de la classe.
 
 Il va me falloir ensuite mettre un contenu à mes méthodes de test. En simple, ce que je voudrais faire c'est ceci:
 
@@ -300,7 +302,7 @@ Je voudrais vérifier que le code de l'étudiant d'une part et le code du corrig
 
 La méthode ``nextInt()`` est l'une des méthodes rendues disponibles par le générateur pour créer des valeurs entières aléatoires. Je génère donc des valeurs jusqu'à ce qu'elles respectent mes spécifications pour ``a`` et ``b``.
 
-Cependant, ma classe test ne peut pas encore être exécutée car en vrai une méthode ``assertPrintsRightAnswer()`` n'existe pas. Toutefois, comme vous aurez pu le remarquer, en programmation tout ce dont on a besoin et qui n'existe pas n'attend que d'être crée :
+Cependant, ma classe test ne peut pas encore être exécutée car en vrai une méthode ``assertPrintsRightAnswer()`` n'existe pas. Toutefois comme vous aurez pu le remarquer, en programmation, tout ce dont on a besoin et qui n'existe pas n'attend que d'être crée :
 
 ```java
 	/**
@@ -342,7 +344,7 @@ Cependant, ma classe test ne peut pas encore être exécutée car en vrai une m�
 			"\nLa réponse attendue : "+rep1, rep1.equals(rep2));
 		}
 ```
-Cette méthode auxiliaire détourne les Strings que l'exécution du code des deux exercices afficherait à l'écran et les met dans les variables ``rep1`` et ``rep2``. Elle compare ensuite à l'aide de la méthode ``equals()`` le contenu des deux String et lance une exception de type ``AssertionError`` si le contenu n'est pas le même. Vous ne devez pas comprendre de cette méthode en détails jusqu'à l'appel de la méthode ``asssertTrue()``. Les lignes les plus importantes sont:
+Cette méthode auxiliaire détourne les Strings que l'exécution du code des deux exercices affiche à l'écran et les met dans les variables ``rep1`` et ``rep2``. Elle compare ensuite à l'aide de la méthode ``equals()`` le contenu des deux String et lance une exception de type ``AssertionError`` si le contenu n'est pas le même. Vous ne devez pas comprendre cette méthode en détails jusqu'à l'appel de la méthode ``asssertTrue()``. Les lignes les plus importantes sont:
 - ``monExoCorr.afficheMax(a, b);``
 - ``monExoStu.afficheMax(a, b);``
 - ``fail("Vous effectuez une opération illégale dans votre code: "+e.getMessage());``
@@ -504,17 +506,19 @@ public class MonExoTests extends junit.framework.TestCase
 				"\nLa réponse attendue : "+rep1, rep1.equals(rep2));
 	}
 }
+
 ```
-Je "teste mes tests" afin d'être sur qu'ils se comportent comme je le veux. J'introduis délibérément des erreurs...
+##Je teste mes tests 
+
+Sur BlueJ, je teste mes tests afin d'être sûr qu'ils se comportent comme je le veux. J'introduis délibérément des erreurs...
 
 En utilisant les fonctionnalités de BlueJ afin d'écrire ces tests, BlueJ s'est chargé lui-même de mettre en place le reste des classes nécessaires. 
 
-![Exécution dans BlueJ](https://github.com/UCL-INGI/LFSAB1401/blob/master/images/bluej.png)
-
+![Exécution dans BlueJ](https://github.com/UCL-INGI/LFSAB1401/blob/master/images_wiki/bluej.png)
 
 Afin que mes tests deviennent plus portables, une [section](https://github.com/UCL-INGI/LFSAB1401/wiki/Conventions-utilis%C3%A9es) de ce manuel est dédié à montrer comment écrire le reste des classes requises en expliquant les conventions dont nous nous sommes servis pour cela. 
 
-Dans mon cas, il faudra juste une classe ``MonExo`` qui contiendra la méthode ``main`` qui fera tourner les tests et qui récupérera les résultats:
+Dans mon cas, il faudra juste une classe ``MonExo`` contenant la méthode ``main`` qui fera tourner les tests et qui récupérera les résultats:
 ```java
 package student;
 
@@ -565,9 +569,21 @@ public class MonExo
 	}
 }
 ```
-Vous remarquerez que grâce à l'extension de la classe ``TestCase``,
-je n'ai pas besoin de me servir de la classe ``Assert`` ni de mettre entre autres les annotations ``@Test`` au dessus des méthodes comme expliqué dans la section détaillée. Les méthodes ``setUp()`` et ``tearDown()`` sont également facultatives.
+Vous remarquerez que grâce à l'extension de la classe ``junit.framework.TestCase``,
+je n'ai pas besoin de me servir de la classe ``Assert`` ni de mettre entre autres les annotations ``@Test`` au dessus des signatures des méthodes comme fait dans la section d'explication détaillée de JUnit. Les méthodes ``setUp()`` et ``tearDown()`` sont facultatives dans tous les cas.
 
 Un autre exemple de comment écrire un test pour un exercice donné se trouve dans la section disponible [ici](https://github.com/UCL-INGI/LFSAB1401/wiki/Conventions-utilis%C3%A9es#nommage-des-fichiers-classes-java).
 
-Rendez-vous [ici](https://github.com/UCL-INGI/LFSAB1401/wiki/Utilisation-du-script-bash-pour-INGInious#description-du-script-dex%C3%A9cution-des-test-) afin de comprendre comment intégrer tout cela à Inginious qui utilise un *scripts bash* pour faire tourner les tests. La (presque) totalité du code vous est déja fournie sous forme de template(modèle) ! :)
+##J'adapte mon script
+
+Je me rends [ici](https://github.com/UCL-INGI/LFSAB1401/wiki/Utilisation-du-script-bash-pour-INGInious#description-du-script-dex%C3%A9cution-des-test-) afin de comprendre comment intégrer tout cela à Inginious qui utilise un *scripts bash* pour faire tourner les tests. La bonne nouvelles c'est que la (presque) totalité du code m'est déjà fournie ! :). Tout ce que je dois faire c'est changer quelques variables du template (modèle) disponible [ici](https://github.com/UCL-INGI/LFSAB1401/blob/master/run) au début du fichier.
+
+```bash
+EXERCICE="MonExo"
+CUSTOMSCRIPT="sh custom.sh"
+CORR=1
+
+# EXECCUSTOM vaut 0 si on n'exécute pas de script "custom" pour faire des vérifications supplémentaires
+EXECCUSTOM=0
+NEXERCICES=1
+```
