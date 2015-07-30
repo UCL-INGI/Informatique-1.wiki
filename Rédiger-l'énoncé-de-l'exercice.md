@@ -21,4 +21,14 @@ Voici comment le modifier:
 
  ````
 
-  ".. code-block:: java correspond à "::" mais avec la précision qu'il doit le mettre en couleur en fonction de la syntaxe java
+  "`.. code-block:: java`" correspond à "`::`" mais avec la précision qu'il doit le mettre en couleur en fonction de la syntaxe java. Exemple: 
+
+ ````
+ .. code-block:: java
+    
+    ceci sera écrit
+    sous forme de code en java
+
+ mais ceci ne le sera plus
+
+ ````
