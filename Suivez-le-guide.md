@@ -504,7 +504,12 @@ public class MonExoTests extends junit.framework.TestCase
 
 En utilisant les fonctionalités de BlueJ afin d'écrire ces tests, BlueJ s'est chargé lui-même de mettre en place le reste des classes nécessaires. 
 
-Afin que mes tests deviennent plus portables, la section **!!!lien!!!** vous montre comment écrire le reste des classes requises. La sections **!!!lien!!!** explique les conventions que nous avons utilisées pou cela. Dans mon cas, il faudra juste une classe MonExo qui contiendra la méthode main qui fera tourner les tests et qui récupèrera les résultats:
+[Exécution dans BlueJ][]
+
+
+Afin que mes tests deviennent plus portables, une [section][https://github.com/UCL-INGI/LFSAB1401/wiki/Conventions-utilis%C3%A9es] de ce manuel est dédié à montrer comment écrire le reste des classes requises en expliquant les conventions dont nous nous sommes servis pour cela. 
+
+Dans mon cas, il faudra juste une classe MonExo qui contiendra la méthode ``main`` qui fera tourner les tests et qui récupèrera les résultats:
 ```java
 package student;
 
@@ -557,7 +562,5 @@ public class MonExo
 ```
 Vous remarquerez que grace à l'exrension de la classe ``TestCase``,
 je n'ai pas besoin de me servir de la classe ``Assert`` ni de mettre entre autres les annotations ``@Test`` au dessus des méthodes.
-
-[Exécution dans BlueJ][]
 
 Un autre exemple de comment écrire un test pour un exercice donné se trouve dans la section **lien**.
