@@ -1,6 +1,6 @@
 Imaginez que vous soyiez dans cet état d'esprit : 
 
-*"J'ai participé au cours LFSAB1401 et j'ai trouvé stimulante la réalisation des exercices en lignes sur le site du cours ou enore durant mon apprentissage personnel je suis tombé sur des colles que je trouverais intéressant de transformer en exercices pour la postérité."*
+*"J'ai participé au cours LFSAB1401 et j'ai trouvé stimulante la réalisation des exercices en lignes sur le site du cours ou encore durant mon apprentissage personnel je suis tombé sur des colles que je trouverais intéressant de transformer en exercices pour la postérité."*
 
 Cela peut être réalisé en suivant quelques étapes simples.
 
@@ -8,7 +8,7 @@ Cela peut être réalisé en suivant quelques étapes simples.
 
 Par exemple,
 
-*"Ecrivez la signature et le corps d’une methode baptisée afficheMax qui prend deux nombres entiers comme arguments et affiche le plus grand de ces nombres. La spécification de cette méthode est :"*
+*"Écrivez la signature et le corps d’une methode baptisée afficheMax qui prend deux nombres entiers comme arguments et affiche le plus grand de ces nombres. La spécification de cette méthode est :"*
 
 ```java
    /**
@@ -20,15 +20,15 @@ Par exemple,
 
 ###J'écris la réponse à la question
 
-L'ideal serait que je connaisse tout de même déja la réponse à la question que je souhaite poser :)
+L'idéal serait que je connaisse tout de même déja la réponse à la question que je souhaite poser :)
 
-Je me sert de blueJ pour écrire le code java qui correspond à la réponse correcte. J'encapsule ma méthode dans une classe nommée MonExoCorr:
+Je me sert de BlueJ pour écrire le code java qui correspond à la réponse correcte. J'encapsule ma méthode dans une classe nommée MonExoCorr:
 
 ```java
 package student;
 
 /**
- * Ecrivez la signature et le corps d’une methode baptisée
+ * Écrivez la signature et le corps d'une méthode baptisée
  * afficheMax qui prend deux nombres entiers comme arguments
  * et affiche le plus grand de ces nombres. 
  * 
@@ -54,7 +54,7 @@ J'écris aussi une réplique de la classe MonExoCorr nommé MonExoStu qui outre 
 package student;
 
 /**
- * Ecrivez la signature et le corps d’une methode baptisée
+ * Écrivez la signature et le corps d’une méthode baptisée
  * afficheMax qui prend deux nombres entiers comme arguments
  * et affiche le plus grand de ces nombres. 
  * 
@@ -75,7 +75,7 @@ public class MonExoStu
 ```
 ###Je prends un café et je pense à ce qu'il faut tester
 
-Un bon entrainement que permet l'écriture de tests est "imaginer" le comportement d'un bout de code informatique dans différentes situations et déterminer lesquelles ce ces situations seraient les plus intéressantes à vérifer. C'est une compétence à part entière.
+Un bon entraînement que permet l'écriture de tests est "imaginer" le comportement d'un bout de code informatique dans différentes situations et déterminer lesquelles ce ces situations seraient les plus intéressantes à vérifier. C'est une compétence à part entière.
 
 J'ai identifié trois situations lorsque une méthode doit calculer le maximum de deux entiers donnés:
 
@@ -83,7 +83,7 @@ J'ai identifié trois situations lorsque une méthode doit calculer le maximum d
 - le premier est plus grand que le second
 - le second est plus grand que le premier
 
-Je ne trouve aucun entier en particulier qui dérroge à l'une de ces situations. Les paramètres dans mon cas ne peuvent pas être égaux à ``null`` et toute valeur entière tombera dans l'un de ces trois cas.
+Je ne trouve aucun entier en particulier qui déroge à l'une de ces situations. Les paramètres dans mon cas ne peuvent pas être égaux à ``null`` et toute valeur entière tombera dans l'un de ces trois cas.
 
 ###J'écris les classes de tests qui vont permettre de vérifier les résultats.
 
@@ -91,7 +91,7 @@ A force d'écrire des tests les programmeurs en sont venus à la conclusion qu'i
 
 L'emploi du framework JUnit à été vue en fin de quadrimestre.
 
-La première classe de test que j'écrit ressemble a priori à ceci :
+La première classe de test que j'écris ressemble a priori à ceci :
 
 ```java
 
@@ -101,7 +101,7 @@ import org.junit.Before;
 import org.junit.Test;
 
 /**
- * Ecrivez la signature et le corps d’une methode baptisée
+ * Écrivez la signature et le corps d’une méthode baptisée
  * afficheMax qui prend deux nombres entiers comme arguments
  * et affiche le plus grand de ces nombres.
  *
@@ -130,7 +130,7 @@ public class MonExoTests extends junit.framework.TestCase
     }
 
     /**
-     * Préparations péallables au test
+     * Préparations préalables au test
      *
      * Appelée avant chaque méthode de la classe
      */
@@ -148,7 +148,7 @@ public class MonExoTests extends junit.framework.TestCase
     }
     
     /**
-     * @pre gen est initilaisé
+     * @pre gen est initialisé
      * @post -
      */
     public void testCorrectnessWhenAEqualsB()
@@ -156,7 +156,7 @@ public class MonExoTests extends junit.framework.TestCase
     }
 
     /**
-     * @pre gen est initilaisé
+     * @pre gen est initialisé
      * @post -
      */
     public void testCorrectnessWhenAGreaterThanB()
@@ -164,7 +164,7 @@ public class MonExoTests extends junit.framework.TestCase
     }
       
     /**
-     * @pre gen est initilaisé
+     * @pre gen est initialisé
      * @post -
      */
     public void testCorrectnessWhenASmallerThanB()
@@ -174,9 +174,9 @@ public class MonExoTests extends junit.framework.TestCase
 ```
 J'ai écrit le squelette d'un ``TestCase`` avec trois tests qui représentent *indépendamment* trois situations dans lesquelles la question de mon énoncé pourrait être posée. J'aurais pu choisir plusieurs autres manières d'écrire ma classe. Par exemple, ne choisir a et b au hasard qu'une seule fois pour les trois cas, mettre les trois cas dans une seule méthode de test...
 
-Losqu'on écrit des tests il est normal d'avoir parfois de longs noms de méthodes car lorsque seules les signatures de méthodes sont affichées à l'utilisateur il faut pouvoir donner un maximum d'informations sur ce que cette méthode a trouvé comme erreur. Mais dans une situation "normale" de programmation cela serait plutôt un piètre choix de conception.
+Lorsqu'on écrit des tests il est normal d'avoir parfois de longs noms de méthodes car lorsque seules les signatures de méthodes sont affichées à l'utilisateur il faut pouvoir donner un maximum d'informations sur ce que cette méthode a trouvé comme erreur. Mais dans une situation "normale" de programmation cela serait plutôt un piètre choix de conception.
 
-Concernant les attributs de la classe, l'objet de type ``Random`` va m'aider à rendre les tests plus "vivants" en produisant des valeurs aléatoires. Une utilité secondiare pourra être réduire la probabilité que l'étudiant devine les valeurs de test ou les code en dur par erreur dans son propre code.
+Concernant les attributs de la classe, l'objet de type ``Random`` va m'aider à rendre les tests plus "vivants" en produisant des valeurs aléatoires. Une utilité secondaire pourra être réduire la probabilité que l'étudiant devine les valeurs de test ou les code en dur par erreur dans son propre code.
 
 Les paramètres ``a`` et ``b`` à passer à la méthode qui est testée, les objets ``monExoStu`` ``monExoCorr`` qui contiennent la réponse de l'étudiant et le corrigé de l'exercice ainsi que des variables ``rep1`` et ``rep2`` qui contiendront les valeurs renvoyées sont aussi des attributs de la classe.
 
@@ -195,7 +195,7 @@ import java.util.Iterator;
 import java.util.Random;
 
 /**
- * Ecrivez la signature et le corps d’une methode baptisée
+ * Écrivez la signature et le corps d’une méthode baptisée
  * afficheMax qui prend deux nombres entiers comme arguments
  * et affiche le plus grand de ces nombres.
  *
@@ -204,7 +204,7 @@ import java.util.Random;
  */
 public class MonExoTests extends junit.framework.TestCase
 {
-    //varibles de classe
+    //variables de classe
     private int a ;
     private int b ;
     private String rep1;
@@ -231,7 +231,7 @@ public class MonExoTests extends junit.framework.TestCase
     }
 
     /**
-     * Préparations péallables au test
+     * Préparations préalables au test
      *
      * Appelée avant chaque méthode de la classe
      */
@@ -249,7 +249,7 @@ public class MonExoTests extends junit.framework.TestCase
     }
     
     /**
-     * @pre gen est initilaisé
+     * @pre gen est initialisé
      * @post -
      */
     public void testCorrectnessWhenAEqualsB()
@@ -263,7 +263,7 @@ public class MonExoTests extends junit.framework.TestCase
     }
 
     /**
-     * @pre gen est initilaisé
+     * @pre gen est initialisé
      * @post -
      */
     public void testCorrectnessWhenAGreaterThanB()
@@ -280,7 +280,7 @@ public class MonExoTests extends junit.framework.TestCase
 
       
     /**
-     * @pre gen est initilaisé
+     * @pre gen est initialisé
      * @post -
      */
     public void testCorrectnessWhenASmallerThanB()
@@ -300,7 +300,7 @@ Je voudrais vérifier que le code de l'étudiant d'une part et le code du corrig
 
 La méthode ``nextInt()`` est l'une des méthodes rendues disponibles par le générateur pour créer des valeurs entières aléatoires. Je génère donc des valeurs jusqu'à ce qu'elles respectent mes spécifications pour ``a`` et ``b``.
 
-Cependant, ma classe test ne peut pas encore être exécutée car en vrai une méthode ``assertPrintsRightAnswer()`` n'existe pas. Toutefois, comme vous aurez pu le remarquer, en programmation tout ce dont on a besin et qui n'existe pas n'attend que d'être crée :
+Cependant, ma classe test ne peut pas encore être exécutée car en vrai une méthode ``assertPrintsRightAnswer()`` n'existe pas. Toutefois, comme vous aurez pu le remarquer, en programmation tout ce dont on a besoin et qui n'existe pas n'attend que d'être crée :
 
 ```java
 	/**
@@ -314,7 +314,7 @@ Cependant, ma classe test ne peut pas encore être exécutée car en vrai une m�
 		baos2 = new ByteArrayOutputStream();
 		ps1 = new PrintStream(baos1);
 		ps2 = new PrintStream(baos2);
-		// sauver le flux normal
+		// sauvegarder le flux normal
 		PrintStream old = System.out;
 		// dire à java qu'il faut utiliser mon flux
 		System.setOut(ps1);
@@ -342,7 +342,7 @@ Cependant, ma classe test ne peut pas encore être exécutée car en vrai une m�
 			"\nLa réponse attendue : "+rep1, rep1.equals(rep2));
 		}
 ```
-Cette méthode auxiliaire détourne les Strings que l'exécution du code des deux exercices afficherait à l'écran et les met dans les variables ``rep1`` et ``rep2``. Elle compare ensite à l'aide de la méthode equals le contenu des deux String et lance une exception de type ``AssertionError`` si le contenu n'est pas le même. Vous ne devez pas comprendre de cette méthode en détails jusqu'à l'appel de la méthode ``asssertTrue()``. Les lignes les plus importantes sont:
+Cette méthode auxiliaire détourne les Strings que l'exécution du code des deux exercices afficherait à l'écran et les met dans les variables ``rep1`` et ``rep2``. Elle compare ensuite à l'aide de la méthode ``equals()`` le contenu des deux String et lance une exception de type ``AssertionError`` si le contenu n'est pas le même. Vous ne devez pas comprendre de cette méthode en détails jusqu'à l'appel de la méthode ``asssertTrue()``. Les lignes les plus importantes sont:
 - ``monExoCorr.afficheMax(a, b);``
 - ``monExoStu.afficheMax(a, b);``
 - ``fail("Vous effectuez une opération illégale dans votre code: "+e.getMessage());``
@@ -366,7 +366,7 @@ import java.util.Iterator;
 import java.util.Random;
 
 /**
- * Ecrivez la signature et le corps d’une methode baptisée
+ * Écrivez la signature et le corps d’une méthode baptisée
  * afficheMax qui prend deux nombres entiers comme arguments
  * et affiche le plus grand de ces nombres.
  *
@@ -375,7 +375,7 @@ import java.util.Random;
  */
 public class MonExoTests extends junit.framework.TestCase
 {
-    //varibles de classe
+    //variables de classe
     private int a ;
     private int b ;
     private String rep1;
@@ -402,7 +402,7 @@ public class MonExoTests extends junit.framework.TestCase
     }
 
     /**
-     * Préparations péallables au test
+     * Préparations préalables au test
      *
      * Appelée avant chaque méthode de la classe
      */
@@ -424,7 +424,7 @@ public class MonExoTests extends junit.framework.TestCase
     }
     
     /**
-     * @pre gen est initilaisé
+     * @pre gen est initialisé
      * @post -
      */
     public void testCorrectnessWhenAEqualsB()
@@ -438,7 +438,7 @@ public class MonExoTests extends junit.framework.TestCase
     }
 
     /**
-     * @pre gen est initilaisé
+     * @pre gen est initialisé
      * @post -
      */
     public void testCorrectnessWhenAGreaterThanB()
@@ -455,7 +455,7 @@ public class MonExoTests extends junit.framework.TestCase
 
       
     /**
-     * @pre gen est initilaisé
+     * @pre gen est initialisé
      * @post -
      */
     public void testCorrectnessWhenASmallerThanB()
@@ -476,7 +476,7 @@ public class MonExoTests extends junit.framework.TestCase
 	 */
 	private void assertPrintsRightAnswer() 
 	{
-		// suaver le flux normal
+		// sauvegarder le flux normal
 		old = System.out;
 		// dire à java qu'il faut utiliser mon flux
 		System.setOut(ps1);
@@ -507,14 +507,14 @@ public class MonExoTests extends junit.framework.TestCase
 ```
 Je "teste mes tests" afin d'être sur qu'ils se comportent comme je le veux. J'introduis délibérément des erreurs...
 
-En utilisant les fonctionalités de BlueJ afin d'écrire ces tests, BlueJ s'est chargé lui-même de mettre en place le reste des classes nécessaires. 
+En utilisant les fonctionnalités de BlueJ afin d'écrire ces tests, BlueJ s'est chargé lui-même de mettre en place le reste des classes nécessaires. 
 
 ![Exécution dans BlueJ](https://github.com/UCL-INGI/LFSAB1401/blob/master/images/bluej.png)
 
 
 Afin que mes tests deviennent plus portables, une [section](https://github.com/UCL-INGI/LFSAB1401/wiki/Conventions-utilis%C3%A9es) de ce manuel est dédié à montrer comment écrire le reste des classes requises en expliquant les conventions dont nous nous sommes servis pour cela. 
 
-Dans mon cas, il faudra juste une classe MonExo qui contiendra la méthode ``main`` qui fera tourner les tests et qui récupèrera les résultats:
+Dans mon cas, il faudra juste une classe ``MonExo`` qui contiendra la méthode ``main`` qui fera tourner les tests et qui récupérera les résultats:
 ```java
 package student;
 
@@ -530,7 +530,7 @@ import org.junit.runner.notification.Failure;
 import org.junit.runners.Suite;
 
 /**
- * Ecrivez la signature et le corps d’une methode baptisée
+ * Écrivez la signature et le corps d’une méthode baptisée
  * afficheMax qui prend deux nombres entiers comme arguments
  * et affiche le plus grand de ces nombres.
  *
@@ -565,8 +565,8 @@ public class MonExo
 	}
 }
 ```
-Vous remarquerez que grace à l'exrension de la classe ``TestCase``,
-je n'ai pas besoin de me servir de la classe ``Assert`` ni de mettre entre autres les annotations ``@Test`` au dessus des méthodes comme explisqué dans la section détaillée. Les méthodes ``setUp()`` et ``tearDown()`` sont également facultatives.
+Vous remarquerez que grâce à l'extension de la classe ``TestCase``,
+je n'ai pas besoin de me servir de la classe ``Assert`` ni de mettre entre autres les annotations ``@Test`` au dessus des méthodes comme expliqué dans la section détaillée. Les méthodes ``setUp()`` et ``tearDown()`` sont également facultatives.
 
 Un autre exemple de comment écrire un test pour un exercice donné se trouve dans la section disponible [ici](https://github.com/UCL-INGI/LFSAB1401/wiki/Conventions-utilis%C3%A9es#nommage-des-fichiers-classes-java).
 
