@@ -110,7 +110,7 @@ public class MonExoTests extends junit.framework.TestCase
     private MonExoCorr monExoCorr;
     
     /**
-     * Constructeur par défaut de la classe MonExoTests extends juint.framework.TestCase
+     * Constructeur par défaut de la classe MonExoTests
      */
     public MonExoTests()
     {
@@ -162,9 +162,8 @@ public class MonExoTests extends junit.framework.TestCase
 }
 ```
 J'ai écrit le squelette d'un ``TestCase`` avec trois tests qui représentent *indépendamment* trois situations dans lesquelles la question de mon énoncé pourrait être posée.
-| Remarque|
-|:-----------------------------------------------------------------------:|
-| L'un des talents que cela développe d'écrire des tests est *d'imaginer* le comportement d'un bout de code informatique dans différentes situations données et de déterminer lesquelles ce ces situations sont les plus intéressantes à vérifer.|
+
+*L'un des talents que cela développe d'écrire des tests est "d'imaginer" le comportement d'un bout de code informatique dans différentes situations données et de déterminer lesquelles ce ces situations sont les plus intéressantes à vérifer.*
 
 
 J'identifie trois situations lorsque une méthode doit calculer le maximum de deux entiers donnés:
@@ -561,6 +560,8 @@ public class MonExo
 }
 ```
 Vous remarquerez que grace à l'exrension de la classe ``TestCase``,
-je n'ai pas besoin de me servir de la classe ``Assert`` ni de mettre entre autres les annotations ``@Test`` au dessus des méthodes.
+je n'ai pas besoin de me servir de la classe ``Assert`` ni de mettre entre autres les annotations ``@Test`` au dessus des méthodes comme explisqué dans la section détaillée. Les méthodes ``setUp()`` et ``tearDown()`` sont également facultatives.
 
 Un autre exemple de comment écrire un test pour un exercice donné se trouve dans la section disponible [ici](https://github.com/UCL-INGI/LFSAB1401/wiki/Conventions-utilis%C3%A9es#nommage-des-fichiers-classes-java).
+
+Rendez-vous [ici](https://github.com/UCL-INGI/LFSAB1401/wiki/Utilisation-du-script-bash-pour-INGInious#description-du-script-dex%C3%A9cution-des-test-) afin de comprendre comment intégrer tout cela à Inginious qui utilise un *scripts bash* pour faire tourner les tests. La (presque) totalité du code vous est déja fournie sous forme de template(modèle) ! :)
