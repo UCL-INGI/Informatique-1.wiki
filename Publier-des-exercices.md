@@ -4,7 +4,7 @@ L'exercice doit tenir dans un dossier qui contient:
 
 -   Le script qui permet d'exécuter la tâche (le template que ovus avez modifié), qui doit impérativement s'appeler **run**.
 -   Le fichier .yaml qui contient l'énoncé de l'exercice, qui doit impérativement s'appeler **task.yaml**.
--   Un dossier `student`, qui contient tous vos fichiers .java à compiler et à exécuter. Il est impératif de mettre les fichiers .java dans le dossier `student`, il faudra donc rajouter la ligne 
+-   Un dossier `student`, qui contient tous vos fichiers .java à compiler et à exécuter. Il est impératif de mettre les fichiers .java dans le dossier `student`, il faudra donc rajouter la ligne :
 
 ````java
 package student;
