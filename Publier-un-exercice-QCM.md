@@ -6,8 +6,8 @@ Vous pouvez donc reprendre ce fichier et le modifier pour écrire vos propres qu
 
 -   le champ `author`, pour y mettre votre nom
 -   le champ `context`, pour y mettre l'énoncé global de la tâche INGInious
--   l'id de chaque question. Dans le fichier d'exemple, les id sont `q1`, `q2`, `q3` et `q4` (`q1` se trouve à la ligne 28). Par convention, il est toujours mieux de mettre comme id "`q1`", "`q2`", etc, mais contrairement aux exercices de code java, ce n'est pas obligatoire pour que cela fonctionne correctement.
--   le champ `text` qui correspond au text de chaque choix de réponse. Ce texte est écrit en rst, on peut donc de nouveau y mettre des blocs de code, etc.
+-   l'id de chaque question : dans le fichier d'exemple, les id sont `q1`, `q2`, `q3` et `q4` (`q1` se trouve à la ligne 28). Par convention, il est toujours mieux de mettre comme id "`q1`", "`q2`", etc, mais contrairement aux exercices de code java, ce n'est pas obligatoire pour que cela fonctionne correctement.
+-   le champ `text`, qui correspond au text de chaque choix de réponse. Ce texte est écrit en rst, on peut donc de nouveau y mettre des blocs de code, etc.
 -   le champ `valid`, que l'on met à true lorsque le choix est valide. Lorsque l'on n'indique pas le champ `valid`, le choix de réponse est par défaut considéré comme erroné.
 -   le champ `header`, qui contient l'énoncé de la sous-question QCM.
 -   le champ `name`, qui contient le titre de la sous-question QCM
