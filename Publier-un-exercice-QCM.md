@@ -11,3 +11,7 @@ Vous pouvez donc reprendre ce fichier et le modifier pour écrire vos propres qu
 -   le champ `valid`, que l'on met à true lorsque le choix est valide. Lorsque l'on n'indique pas le champ `valid`, le choix de réponse est par défaut considéré comme erroné.
 -   le champ `header`, qui contient l'énoncé de la sous-question QCM.
 -   le champ `name`, qui contient le titre de la sous-question QCM
+
+Pour qu'INGInious puisse utiliser cet exercice, vous devez le publier sous la forme d'un dossier contenant uniquement le fichier `task.yaml`.
+
+[Voici un exemple de dossier d'exercice QCM](https://github.com/UCL-INGI/Informatique-1/tree/master/Mission2/demarrage/m2dem1).
