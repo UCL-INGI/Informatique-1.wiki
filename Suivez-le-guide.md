@@ -576,7 +576,7 @@ Un autre exemple de comment écrire un test pour un exercice donné se trouve da
 
 ###J'adapte mon script
 
-Je me rends [ici](https://github.com/UCL-INGI/LFSAB1401/wiki/Utilisation-du-script-bash-pour-INGInious#description-du-script-dex%C3%A9cution-des-test-) afin de comprendre comment intégrer tout cela à Inginious qui utilise un *scripts bash* pour faire tourner les tests. La bonne nouvelles c'est que la (presque) totalité du code m'est déjà fournie ! :). Tout ce que je dois faire c'est changer quelques variables du template (modèle) disponible [ici](https://github.com/UCL-INGI/LFSAB1401/blob/master/run) au début du fichier.
+Je me rends [ici](https://github.com/UCL-INGI/LFSAB1401/wiki/Utilisation-du-script-bash-pour-INGInious#description-du-script-dex%C3%A9cution-des-test-) afin de comprendre comment intégrer tout cela à Inginious qui utilise un *script bash* pour faire tourner les tests. La bonne nouvelles c'est que la (presque) totalité du code m'est déjà fournie ! :). Tout ce que je dois faire c'est changer quelques variables du template (modèle) disponible [ici](https://github.com/UCL-INGI/LFSAB1401/blob/master/run) au début du fichier.
 
 ```bash
 EXERCICE="MonExo"
@@ -589,7 +589,7 @@ NEXERCICES=1
 ```
 ###Je découvre une méthode simple et intuitive de structurer un texte.
 
-Pour que INGInious comprenne comment vous voudriez afficher vos exerces, il faut lui fournir du YAML. Je peux consulter la section [Rédiger l'énoncé de l'exercice](https://github.com/UCL-INGI/LFSAB1401/wiki/R%C3%A9diger-l%27%C3%A9nonc%C3%A9-de-l%27exercice) pour mieux comprendre de quoi il s'agit.
+Pour que INGInious comprenne comment vous voudriez afficher vos exerces, il faut lui fournir du YAML. Je peux consulter la section [Rédiger l'énoncé de l'exercice](https://github.com/UCL-INGI/LFSAB1401/wiki/R%C3%A9diger-l%27%C3%A9nonc%C3%A9-de-l%27exercice) pour mieux comprendre de quoi il s'agit (Cette section explique également comment écrire des QCMs dans un fichier yaml compréhensible par INGInious).
 
 Mon énoncé du début se traduit donc comme suit, je mets le tout dans un fichier nommé *task.yaml*.
 
