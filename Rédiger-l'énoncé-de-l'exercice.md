@@ -1,4 +1,4 @@
-Pour que l'exercice soit utilisable sur INGINnious, il faut aussi rédiger l'énoncé. Les énoncés des tâches sur INGInious se font dans un fichier `.yaml`. Le YAML est un langage simple permettant de formater du texte ce qui permet par après de le parser facilement. Nous vous fournissons un template du fichier .yaml que vous devrez juste remplir avec l'énoncé dela tâche. Ce fichier est diponible [ICI](https://github.com/UCL-INGI/LFSAB1401/blob/master/template_task.yaml) et devra absolument se nommer **task.yaml** pour que INGInious l'exécute.
+Pour que l'exercice soit utilisable sur INGINnious, il faut aussi rédiger l'énoncé. Les énoncés des tâches sur INGInious se font dans un fichier `.yaml`. Le YAML est un langage simple permettant de formater du texte ce qui permet par après de le parser facilement. Nous vous fournissons un template du fichier .yaml que vous devrez juste remplir avec l'énoncé de la tâche. Ce fichier est diponible [ICI](https://github.com/UCL-INGI/LFSAB1401/blob/master/template_task.yaml) et devra absolument se nommer **task.yaml** pour que INGInious l'exécute.
 
 Voici comment le modifier:
 
@@ -35,3 +35,5 @@ Voici comment le modifier:
   ````
 
 En ce qui concerne le [template](https://github.com/UCL-INGI/LFSAB1401/blob/master/template_task.yaml) que l'on vous fournit, vous pouvez voir ce qu'il donne une fois lu par INGInious à [cette adresse](https://inginious.info.ucl.ac.be/course/LFSAB1401/m4dem3).
+
+Notez enfin que vous pouvez également proposer sur INGInious des questions à choix multiples (QCMs). La formule QCM est avantageuse lorsque que vous voudrez faire réaliser à l'apprenant un exercice de façon rapide en minimisant son effort de rédaction afin de tester l'acquisition de connaissances simples. Nous vous fournissons un template de fichier .yaml pour la rédaction de QCMs disponible [ici]().
