@@ -36,4 +36,4 @@ Voici comment le modifier:
 
 En ce qui concerne le [template](https://github.com/UCL-INGI/LFSAB1401/blob/master/template_task.yaml) que l'on vous fournit, vous pouvez voir ce qu'il donne une fois lu par INGInious à [cette adresse](https://inginious.info.ucl.ac.be/course/LFSAB1401/m4dem3).
 
-Notez enfin que vous pouvez également proposer sur INGInious des questions à choix multiples (QCMs). La formule QCM est avantageuse lorsque que vous voudrez faire réaliser à l'apprenant un exercice de façon rapide en minimisant son effort de rédaction afin de tester l'acquisition de connaissances simples. Nous vous fournissons un template de fichier .yaml pour la rédaction de QCMs disponible [ici]().
+Notez enfin que vous pouvez également proposer sur INGInious des questions à choix multiples (QCMs). La formule QCM est avantageuse lorsque que vous voudrez faire réaliser à l'apprenant un exercice de façon rapide en minimisant son effort de rédaction afin de tester l'acquisition de connaissances simples. Nous vous fournissons un template de fichier `.yaml` pour la rédaction de QCMs disponible [ici](https://github.com/UCL-INGI/Informatique-1/blob/master/template_task_QCM.yaml).
