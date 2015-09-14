@@ -587,7 +587,7 @@ CORR=1
 EXECCUSTOM=0
 NEXERCICES=1
 ```
-###Je découvre une méthode simple et intuitive de structurer un texte.
+###Je découvre une façon simple et intuitive de structurer un texte.
 
 Pour que INGInious comprenne comment vous voudriez afficher vos exerces, il faut lui fournir du YAML. Je peux consulter la section [Rédiger l'énoncé de l'exercice](https://github.com/UCL-INGI/LFSAB1401/wiki/R%C3%A9diger-l%27%C3%A9nonc%C3%A9-de-l%27exercice) pour mieux comprendre de quoi il s'agit (Cette section explique également comment écrire des QCMs dans un fichier yaml compréhensible par INGInious).
 
